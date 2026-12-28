@@ -1,0 +1,27 @@
+# Builds the files to pass on, for Windows and for the Mac. By hand only; publishes nothing.
+name: Package
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-2022
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with: { persist-credentials: false }
+      - run: .\scripts\package-windows.ps1 -Out D:\out
+        shell: powershell
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always()
+        with: { name: wirefx-windows, path: 'D:\out', retention-days: 7 }
+  macos:
+    runs-on: macos-15
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with: { persist-credentials: false }
+      - run: scripts/build-mac.sh && scripts/make-dmg.sh
+      - run: auval -v aufx Mdrg Mrig | tail -5
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with: { name: wirefx-mac, path: Release/*.dmg, retention-days: 7 }
