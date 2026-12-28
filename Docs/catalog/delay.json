@@ -1,0 +1,578 @@
+[
+ {
+  "key": "anagram#digital-delay",
+  "block": "delay.clear",
+  "relation": "is",
+  "why": "Generic clean delay, no hardware named by the maker. Blend is Mix, the three ranges are one Time control, note values come from tempo sync."
+ },
+ {
+  "key": "anagram#analog-delay",
+  "block": "delay.amber",
+  "relation": "is",
+  "why": "Generic bucket-brigade manner; the comparison with two pedals is a users' opinion, so no circuit is claimed. High cut 20 kHz, modulation 0."
+ },
+ {
+  "key": "anagram#modulation-delay",
+  "block": "delay.ripple",
+  "relation": "is",
+  "why": "Same controls and ranges: both cuts, mod rate 0.2 to 2 Hz, depth, defaults taken over."
+ },
+ {
+  "key": "anagram#tape-delay",
+  "block": "delay.reel",
+  "relation": "is",
+  "why": "Same controls: seven head sets, wow and flutter, age, drive, mono or stereo. Repeat Rate is shown as Time."
+ },
+ {
+  "key": "anagram#reverse-delay",
+  "block": "delay.rewind",
+  "relation": "is",
+  "why": "Stretch length 60 to 2000 ms, feedback, modulation, mono or stereo; Auto Trigger off."
+ },
+ {
+  "key": "anagram#ping-pong-delay",
+  "block": "delay.volley",
+  "relation": "is",
+  "why": "Voice, filter, image and movement are controls of the block; Offset 100 %."
+ },
+ {
+  "key": "anagram#reverse-ping-pong-delay",
+  "block": "delay.backhand",
+  "relation": "is",
+  "why": "Backwards repeats that change sides, same control list."
+ },
+ {
+  "key": "boss-gx#delay",
+  "block": "delay.clear",
+  "relation": "is",
+  "why": "Plain digital delay up to 2 s with a high cut; bass and treble at 0."
+ },
+ {
+  "key": "boss-gx#delay-plus-mono",
+  "block": "delay.driftduck",
+  "relation": "is",
+  "why": "Routing Mono, with the same modulation and ducking controls."
+ },
+ {
+  "key": "boss-gx#delay-plus-dir-efx",
+  "block": "delay.driftduck",
+  "relation": "variant-setting",
+  "why": "Routing Direct / Effect."
+ },
+ {
+  "key": "boss-gx#delay-plus-stereo",
+  "block": "delay.driftduck",
+  "relation": "variant-setting",
+  "why": "Routing Stereo."
+ },
+ {
+  "key": "boss-gx#delay-plus-pan",
+  "block": "delay.driftduck",
+  "relation": "variant-setting",
+  "why": "Routing Pan with Tap Time in percent."
+ },
+ {
+  "key": "boss-gx#delay-plus-reverse",
+  "block": "delay.rewind",
+  "relation": "variant-setting",
+  "why": "Auto Trigger and the three ducking controls in use, Mode Mono."
+ },
+ {
+  "key": "boss-gx#delay-plus-dual",
+  "block": "delay.twin",
+  "relation": "is",
+  "why": "Two lines in series, parallel or left and right, voices Clean, Pan, Analog, Tape. Modulation and ducking stay at 0, as this unit hides them."
+ },
+ {
+  "key": "boss-gx#analog-delay-mono",
+  "block": "delay.amber",
+  "relation": "is",
+  "why": "Unnamed analog-style algorithm, 12 to 1200 ms, output Mono."
+ },
+ {
+  "key": "boss-gx#analog-delay-dir-efx",
+  "block": "delay.amber",
+  "relation": "variant-setting",
+  "why": "Output Direct / Effect."
+ },
+ {
+  "key": "boss-gx#space-echo",
+  "block": "delay.orbit",
+  "relation": "variant-setting",
+  "why": "The machine is named by the maker. Head Spacing Even gives its heads at two and three times head 1; it leaves out the single heads 2 and 3. Modulation and ducking are extras of the block."
+ },
+ {
+  "key": "boss-gx#shimmer-delay",
+  "block": "delay.halo",
+  "relation": "is",
+  "why": "Pitch, Pitch Balance and Pitch Feedback with the same ranges."
+ },
+ {
+  "key": "boss-gx#tera-echo",
+  "block": "delay.aura",
+  "relation": "is",
+  "why": "Same control list; Trigger is Hold."
+ },
+ {
+  "key": "boss-gx#twist",
+  "block": "delay.gyre",
+  "relation": "is",
+  "why": "Both release modes, rise, fall and fade times."
+ },
+ {
+  "key": "boss-gx#warp",
+  "block": "delay.reverie",
+  "relation": "is",
+  "why": "Time, Trigger and Level; the inside is not published."
+ },
+ {
+  "key": "boss-gx#gx1-glitch",
+  "block": "delay.fourshot",
+  "relation": "is",
+  "why": "Stutter of a very short slice while Trigger is on. TIME 0 to 100 maps to Time, GLITCH to Duty, BALANCE 100 to Direct Level 0. The compact unit describes the same effect as the floor unit."
+ },
+ {
+  "key": "boss-gx#gx1-sub-delay",
+  "block": "delay.clear",
+  "relation": "is",
+  "why": "Second plain delay with time, feedback, level and high cut; the grid can hold as many as wanted."
+ },
+ {
+  "key": "boss-gx#delay-plus-dual-line-analog",
+  "block": "delay.twin",
+  "relation": "variant-setting",
+  "why": "Voice 1 or Voice 2 set to Analog: a line type inside the dual delay, not an effect of its own. Up to 2000 ms."
+ },
+ {
+  "key": "boss-gx#delay-plus-dual-line-tape",
+  "block": "delay.twin",
+  "relation": "variant-setting",
+  "why": "Voice 1 or Voice 2 set to Tape: the other hidden line type."
+ },
+ {
+  "key": "boss-gt#delay-delay-1-4",
+  "block": "delay.clear",
+  "relation": "is",
+  "why": "Plain digital delay, no type selector; four instances are four blocks in the grid."
+ },
+ {
+  "key": "boss-gt#mdelay-mono",
+  "block": "delay.driftduck",
+  "relation": "is",
+  "why": "Same algorithm family and controls as the GX type Mono."
+ },
+ {
+  "key": "boss-gt#mdelay-pan",
+  "block": "delay.driftduck",
+  "relation": "variant-setting",
+  "why": "Routing Pan with Tap Time."
+ },
+ {
+  "key": "boss-gt#mdelay-stereo1",
+  "block": "delay.driftduck",
+  "relation": "variant-setting",
+  "why": "Dry left, delay right: routing Direct / Effect."
+ },
+ {
+  "key": "boss-gt#mdelay-stereo2",
+  "block": "delay.driftduck",
+  "relation": "variant-setting",
+  "why": "Separate channels: routing Stereo."
+ },
+ {
+  "key": "boss-gt#mdelay-analog",
+  "block": "delay.amber",
+  "relation": "is",
+  "why": "Unnamed analog style, 12 to 1200 ms, same controls as the GX type."
+ },
+ {
+  "key": "boss-gt#mdelay-analog-st",
+  "block": "delay.amber",
+  "relation": "variant-setting",
+  "why": "Output Direct / Effect."
+ },
+ {
+  "key": "boss-gt#mdelay-tape",
+  "block": "delay.reel",
+  "relation": "variant-setting",
+  "why": "No machine is named. Heads at 2 and 3 times, five head sets, Mod Rate and Depth for the waver."
+ },
+ {
+  "key": "boss-gt#mdelay-reverse",
+  "block": "delay.rewind",
+  "relation": "variant-setting",
+  "why": "Auto Trigger as a switch, ducking and high cut present, Mode Mono."
+ },
+ {
+  "key": "boss-gt#mdelay-shimmer",
+  "block": "delay.halo",
+  "relation": "is",
+  "why": "Same three pitch controls."
+ },
+ {
+  "key": "boss-gt#mdelay-dual",
+  "block": "delay.twin",
+  "relation": "is",
+  "why": "Same modes and voices, with modulation, ducking and direct level."
+ },
+ {
+  "key": "boss-gt#mdelay-warp",
+  "block": "delay.reverie",
+  "relation": "is",
+  "why": "Same effect as on the GX: Trigger and Level."
+ },
+ {
+  "key": "boss-gt#mdelay-twist",
+  "block": "delay.gyre",
+  "relation": "is",
+  "why": "Same modes and times."
+ },
+ {
+  "key": "boss-gt#mdelay-space-echo",
+  "block": "delay.orbit",
+  "relation": "variant-setting",
+  "why": "Named machine; Head Spacing Even, wow and flutter, modulation and the three ducking controls are extras of the block."
+ },
+ {
+  "key": "boss-gt#mdelay-tape-echo-px",
+  "block": "delay.slide",
+  "relation": "is",
+  "why": "The maker names only \"Maestro Echoplex\" with one head. The solid-state model is used because its factory drawing is complete; the tube model is delay.valveslide. Modulation and ducking are extras."
+ },
+ {
+  "key": "boss-gt#mdelay-bin-drum-echo",
+  "block": "delay.drum",
+  "relation": "is",
+  "why": "Named machine, twelve head sets and the Echo, Repeat, Swell selector. The repeat control has no effect in Echo, as in the drawing."
+ },
+ {
+  "key": "boss-gt#mdelay-warm",
+  "block": "delay.felt",
+  "relation": "is",
+  "why": "The release notes name it after the compact pedal's Warm mode."
+ },
+ {
+  "key": "boss-gt#mdelay-glitch",
+  "block": "delay.fourshot",
+  "relation": "is",
+  "why": "Four short delay sounds at a quarter of the set time, Trigger and Duty."
+ },
+ {
+  "key": "boss-gt#mdelay-sde-3000",
+  "block": "delay.rack83",
+  "relation": "is",
+  "why": "Named unit with Filter, Time x2 and both phase switches."
+ },
+ {
+  "key": "boss-gt#mdelay-dd-20-standard",
+  "block": "delay.tilt",
+  "relation": "is",
+  "why": "Mode Standard, Tone flat at 50."
+ },
+ {
+  "key": "boss-gt#mdelay-dd-20-analog",
+  "block": "delay.tilt",
+  "relation": "variant-setting",
+  "why": "Mode Analog: another position of the same pedal's mode switch."
+ },
+ {
+  "key": "boss-gt#reverb-tera-echo",
+  "block": "delay.aura",
+  "relation": "is",
+  "why": "Same effect placed in the reverb section; three output modes, Trigger holds."
+ },
+ {
+  "key": "boss-gt#x-delay-modulate-delay",
+  "block": "delay.driftduck",
+  "relation": "variant-setting",
+  "why": "Mod Rate and Mod Depth in use, ducking at 0; the newer unit offers the type only in this way."
+ },
+ {
+  "key": "boss-gt#x-me90-delay-plus-reverb",
+  "block": "delay.room",
+  "relation": "is",
+  "why": "Delay whose repeats run through a stereo reverb."
+ },
+ {
+  "key": "boss-gt#x-me90-cho-plus-delay",
+  "block": "delay.chorale",
+  "relation": "variant-setting",
+  "why": "Applies To: All, Mode Chorus. How the original joins the two is not published."
+ },
+ {
+  "key": "boss-gt#x-me90-pedal-osc-delay",
+  "block": "delay.runaway",
+  "relation": "is",
+  "why": "One treadle controls feedback and time into oscillation."
+ },
+ {
+  "key": "hx-effects#delay-simple-delay",
+  "block": "delay.clear",
+  "relation": "is",
+  "why": "Clean digital delay with nothing added; Scale is Time Scale."
+ },
+ {
+  "key": "hx-effects#delay-mod-chorus-echo",
+  "block": "delay.chorale",
+  "relation": "is",
+  "why": "Chorus or vibrato on the repeats only, with both cuts, Scale and Spread."
+ },
+ {
+  "key": "hx-effects#delay-dual-delay",
+  "block": "delay.twin",
+  "relation": "variant-setting",
+  "why": "Routing L / R with both voices Clean gives independent left and right lines; the two Mix controls are Level 1 and Level 2."
+ },
+ {
+  "key": "hx-effects#delay-multitap-4",
+  "block": "delay.taps",
+  "relation": "is",
+  "why": "Four taps with scale, level and pan, Diffusion, cuts and modulation."
+ },
+ {
+  "key": "hx-effects#delay-multitap-6",
+  "block": "delay.taps",
+  "relation": "variant-setting",
+  "why": "The same field of taps with Taps set to 6; Diffusion and modulation at 0."
+ },
+ {
+  "key": "hx-effects#delay-ping-pong",
+  "block": "delay.volley",
+  "relation": "is",
+  "why": "Cross-coupled lines, Scale is Offset, Spread 0 is mono; voice Digital."
+ },
+ {
+  "key": "hx-effects#delay-sweep-echo",
+  "block": "delay.sweep",
+  "relation": "is",
+  "why": "Moving filter on the repeats with start, range, resonance, shape and duty. Tape Colour 0, as the newer model's description names no tape."
+ },
+ {
+  "key": "hx-effects#delay-ducked-delay",
+  "block": "delay.courtesy",
+  "relation": "is",
+  "why": "Named rack unit; Threshold, Ducking, Attack, Release and the dynamics type. Feedback Phase is the invert switch of the rack."
+ },
+ {
+  "key": "hx-effects#delay-reverse-delay",
+  "block": "delay.rewind",
+  "relation": "is",
+  "why": "Backwards stretches with cuts and modulation; Auto Trigger off."
+ },
+ {
+  "key": "hx-effects#delay-vintage-digital",
+  "block": "delay.converter",
+  "relation": "is",
+  "why": "Bit Depth, Sample Rate, Headroom, modulation and Scale."
+ },
+ {
+  "key": "hx-effects#delay-vintage-swell",
+  "block": "delay.swelldigital",
+  "relation": "is",
+  "why": "Swell (Threshold, Attack) in front of the converter voice with bits, rate and modulation."
+ },
+ {
+  "key": "hx-effects#delay-pitch-echo",
+  "block": "delay.stair",
+  "relation": "is",
+  "why": "Pitch shifter in the loop; Interval, Cents, both cuts, Scale."
+ },
+ {
+  "key": "hx-effects#delay-transistor-tape",
+  "block": "delay.slide",
+  "relation": "is",
+  "why": "Named solid-state tape echo. Headroom is Record Level, turned the other way; Scale is Time Scale. The dry sound is loaded by the record amplifier as in the drawing and loses treble above 4 kHz; Flat Dry Path avoids it."
+ },
+ {
+  "key": "hx-effects#delay-cosmos-echo",
+  "block": "delay.orbit",
+  "relation": "is",
+  "why": "Named machine: Time, Ramp, Feedback, Mode (Heads), Bass, Treble, FB Tone, Splice and Dry Thru all have a control."
+ },
+ {
+  "key": "hx-effects#delay-harmony-delay",
+  "block": "delay.harmony",
+  "relation": "is",
+  "why": "Key, scale, two voices and the root, each with level, place and share of the time."
+ },
+ {
+  "key": "hx-effects#delay-bucket-brigade",
+  "block": "delay.dusk",
+  "relation": "is",
+  "why": "Named pedal, solved from its netlist. Headroom is Input Level, turned the other way; Noise and Scale are extras. Noise at 50 % is the chip's data sheet."
+ },
+ {
+  "key": "hx-effects#delay-adriatic-delay",
+  "block": "delay.dusk",
+  "relation": "variant-setting",
+  "why": "The same pedal with a modulation added to the clock: Mod Rate and Mod Depth above 0. BBD Size is Chip Size, which gives the long times. The rest of the audio path does not change; the modification's own circuit is not published."
+ },
+ {
+  "key": "hx-effects#delay-adriatic-swell",
+  "block": "delay.swellbucket",
+  "relation": "is",
+  "why": "Swell (Threshold, Attack) in front of a modulated bucket-brigade voice with chip size and noise."
+ },
+ {
+  "key": "hx-effects#delay-elephant-man",
+  "block": "delay.longbucket",
+  "relation": "is",
+  "why": "Named pedal, solved from a reproduction's netlist; Chorus / Vibrato switch, depth, Noise, Scale and Spread."
+ },
+ {
+  "key": "hx-effects#delay-multi-pass",
+  "block": "delay.prism",
+  "relation": "is",
+  "why": "Six taps through band-pass filters; Pattern and Mode as published."
+ },
+ {
+  "key": "hx-effects#delay-heliosphere",
+  "block": "delay.corona",
+  "relation": "is",
+  "why": "Reverb inside the loop, Scale, Headroom."
+ },
+ {
+  "key": "hx-effects#delay-poly-sustain",
+  "block": "delay.held",
+  "relation": "is",
+  "why": "All eleven controls plus the switch."
+ },
+ {
+  "key": "hx-effects#delay-glitch-delay",
+  "block": "delay.shards",
+  "relation": "is",
+  "why": "All controls by name, with the two intervals and both cuts."
+ },
+ {
+  "key": "hx-effects#delay-euclidean-delay",
+  "block": "delay.euclid",
+  "relation": "is",
+  "why": "Steps, Fill and Rotate with the same ranges."
+ },
+ {
+  "key": "hx-effects#delay-adt",
+  "block": "delay.doubler",
+  "relation": "is",
+  "why": "Two decks with the published limits of 20 and 200 ms."
+ },
+ {
+  "key": "hx-effects#delay-crisscross",
+  "block": "delay.lattice",
+  "relation": "is",
+  "why": "Two cross-fed lines with modulation phase and converter reduction."
+ },
+ {
+  "key": "hx-effects#delay-tesselator",
+  "block": "delay.tiles",
+  "relation": "is",
+  "why": "Captures before the switch, 1 to 50 steps, speed or pitch ramp."
+ },
+ {
+  "key": "hx-effects#delay-ratchet",
+  "block": "delay.catch",
+  "relation": "is",
+  "why": "Captures after the switch and loops while held."
+ },
+ {
+  "key": "hx-effects#delay-ping-pong-legacy",
+  "block": "delay.volley",
+  "relation": "is",
+  "why": "Offset and Spread, as in the older units."
+ },
+ {
+  "key": "hx-effects#delay-dynamic-legacy",
+  "block": "delay.courtesy",
+  "relation": "is",
+  "why": "Older model of the same named rack unit: Threshold and Ducking."
+ },
+ {
+  "key": "hx-effects#delay-stereo-legacy",
+  "block": "delay.twin",
+  "relation": "variant-setting",
+  "why": "Routing L / R, voices Clean: own time and feedback per side."
+ },
+ {
+  "key": "hx-effects#delay-digital-legacy",
+  "block": "delay.clear",
+  "relation": "variant-setting",
+  "why": "The clean delay with its Bass and Treble shelves in use."
+ },
+ {
+  "key": "hx-effects#delay-dig-w-mod-legacy",
+  "block": "delay.chorale",
+  "relation": "variant-setting",
+  "why": "Mode Chorus, Applies To Repeats."
+ },
+ {
+  "key": "hx-effects#delay-reverse-legacy",
+  "block": "delay.rewind",
+  "relation": "variant-setting",
+  "why": "Mod Speed and Mod Depth in use."
+ },
+ {
+  "key": "hx-effects#delay-lo-res-legacy",
+  "block": "delay.converter",
+  "relation": "variant-setting",
+  "why": "Bit Depth 6 to 24 with Tone, Sample Rate at 48 kHz."
+ },
+ {
+  "key": "hx-effects#delay-tube-echo-legacy",
+  "block": "delay.valveslide",
+  "relation": "is",
+  "why": "Named as the first tube model. Its drawing was not found; the circuit used is the next revision with the same tubes. Drive is Record Level."
+ },
+ {
+  "key": "hx-effects#delay-tape-echo-legacy",
+  "block": "delay.slide",
+  "relation": "same-circuit",
+  "why": "The same solid-state machine as the newer model; Bass and Treble are extras of the block."
+ },
+ {
+  "key": "hx-effects#delay-sweep-echo-legacy",
+  "block": "delay.sweep",
+  "relation": "is",
+  "why": "Tube-tape tone with a swept filter: Tape Colour up, Band-Pass, Sine; Dry Thru is Flat Dry Path."
+ },
+ {
+  "key": "hx-effects#delay-echo-platter-legacy",
+  "block": "delay.drum",
+  "relation": "same-circuit",
+  "why": "The same drum echo; the maker does not say which model. Drive is Input Volume, Selector Repeat."
+ },
+ {
+  "key": "hx-effects#delay-analog-echo-legacy",
+  "block": "delay.dusk",
+  "relation": "same-circuit",
+  "why": "The same pedal as the newer model; Bass and Treble are extras of the block."
+ },
+ {
+  "key": "hx-effects#delay-analog-w-mod-legacy",
+  "block": "delay.longbucket",
+  "relation": "same-circuit",
+  "why": "The same pedal as the newer model; Mod Speed is Rate Trim."
+ },
+ {
+  "key": "hx-effects#delay-auto-volume-echo-legacy",
+  "block": "delay.swelltape",
+  "relation": "is",
+  "why": "Swell time and tape wobble depth, as in the guide of the older units."
+ },
+ {
+  "key": "hx-effects#delay-multi-head-legacy",
+  "block": "delay.quadloop",
+  "relation": "is",
+  "why": "Named machine. It has three playback heads; the fourth of the model is an extra of the block."
+ },
+ {
+  "key": "hx-effects#delay-phaze-eko-legacy",
+  "block": "delay.phase",
+  "relation": "is",
+  "why": "Tube-tape tone with a vibe-like phasing on the repeats; Speed and Depth."
+ },
+ {
+  "key": "hx-effects#delay-bubble-echo-legacy",
+  "block": "delay.bubble",
+  "relation": "is",
+  "why": "Filter sweep cut up and reordered on the repeats; Speed and Depth."
+ }
+]

@@ -1,0 +1,51 @@
+#include "Starts.h"
+
+// Settings to begin with for the fuzzes in Source/dsp/effects/fuzz/Icon*.cpp. One line for each start, like Starts.cpp.
+const std::vector<Start>& iconStartsC()
+{
+    static const std::vector<Start> list {
+        { "fuzz.tempest", "Scooped octave riffs", "The famous side: hollow, huge, an octave on top", "guitar", { { "expander", 8.0f }, { "tone", 0.0f } }, -8.1f, true, 0.0f },
+        { "fuzz.tempest", "Plain and mid-heavy", "The other side of the switch, for lines that have to be heard", "guitar", { { "expander", 5.0f }, { "tone", 1.0f } }, -5.1f, false, 2.0f },
+        { "fuzz.hornet", "Broken speaker", "Raspy fuzz without a middle, for noisy walls", "guitar", { { "fuzz", 9.0f }, { "scoop", 10.0f } }, -8.5f, true, 0.0f },
+        { "fuzz.hornet", "Filled in", "The hole closed: a buzz that carries a melody", "guitar", { { "volume", 2.0f }, { "fuzz", 4.0f }, { "scoop", 0.0f } }, -11.2f, false, 2.0f },
+        { "fuzz.rasp", "Psychedelic buzz", "Depth up: thin, nasal, spitting", "guitar", { { "depth", 9.0f } }, -13.1f, true, 0.0f },
+        { "fuzz.rasp", "Fatter side", "Depth down: only the first transistor, with body", "guitar", { { "depth", 1.0f } }, -11.4f, false, 0.0f },
+        { "fuzz.flock", "Octave lead", "Octave on, notes above the twelfth fret", "guitar", { { "sustain", 7.0f }, { "tone", 4.0f }, { "octave", 1.0f } }, -7.1f, true, 2.0f },
+        { "fuzz.flock", "Thick riffs", "Octave off: a dense fuzz for low strings", "guitar", { { "sustain", 9.0f }, { "tone", 2.0f }, { "octave", 0.0f } }, -10.3f, false, 0.0f },
+        { "fuzz.simmer", "Edge with grit", "Low Harmonics: full chords, torn at the edges", "guitar", { { "harmonics", 3.5f } }, -6.1f, true, 0.0f },
+        { "fuzz.simmer", "Hard and dry", "The second set of values, all the way up, for short riffs", "guitar", { { "harmonics", 9.5f }, { "balance", 4.0f }, { "version", 1.0f }, { "diodes", 0.0f } }, -10.7f, false, 0.0f },
+        { "fuzz.tundra", "Bass wall", "All the lows stay in, the wave nearly square", "bass", { { "wool", 6.0f }, { "pinch", 3.0f }, { "eq", 4.0f }, { "lows", 0.0f } }, -5.6f, true, 0.0f },
+        { "fuzz.tundra", "Gated synth", "Pinch up: narrow pulses, notes break off", "bass", { { "wool", 10.0f }, { "pinch", 9.0f }, { "eq", 8.0f } }, -6.6f, false, 0.0f },
+        { "fuzz.tundra", "Guitar, heavy and wide", "For slow riffs on low strings", "guitar", { { "output", 7.0f }, { "wool", 8.0f }, { "pinch", 5.0f }, { "eq", 6.0f }, { "lows", 2.0f } }, -8.6f, false, 0.0f },
+        { "fuzz.thresher", "Screaming octave", "Fuzz alone with the tone stage in", "guitar", { { "sustain", 8.0f }, { "tone", 6.0f }, { "blend", 10.0f }, { "boost", 1.0f } }, -7.1f, true, 2.0f },
+        { "fuzz.thresher", "Guitar behind the fuzz", "Blend down, so that chords keep their notes", "guitar", { { "sustain", 6.0f }, { "tone", 3.0f }, { "blend", 3.0f }, { "boost", 0.0f } }, -9.9f, false, 0.0f },
+        { "fuzz.bramble", "Singing sustain", "Sustain up, Timbre in the middle, for long notes", "guitar", { { "sustain", 10.0f }, { "balance", 7.0f }, { "timbre", 6.0f }, { "level", 5.5f } }, -8.4f, true, 2.0f },
+        { "fuzz.bramble", "Thin and starved", "Balance down and Timbre bright: a small, angry voice", "guitar", { { "sustain", 5.5f }, { "balance", 3.7f }, { "timbre", 1.8f }, { "level", 8.3f } }, -6.9f, false, 0.0f },
+        { "fuzz.moor", "Smooth heavy chords", "Rounder than a silicon sustainer, middle left in", "guitar", { { "fuzz", 6.0f }, { "tone", 4.0f }, { "shift", 8.0f } }, -8.9f, true, 0.0f },
+        { "fuzz.moor", "Scooped lead", "Shift down and Tone up", "guitar", { { "fuzz", 9.0f }, { "tone", 7.0f }, { "shift", 1.0f } }, -7.4f, false, 2.0f },
+        { "fuzz.brine", "Enormous", "Scoop and Sustain up, for drop tunings", "guitar", { { "sustain", 9.0f }, { "scoop", 7.0f }, { "filter", 4.0f } }, -9.5f, true, 0.0f },
+        { "fuzz.brine", "Open and crunchy", "Crunch up, Sustain down: less squeeze, more pick", "guitar", { { "sustain", 2.0f }, { "scoop", 0.0f }, { "crunch", 9.0f }, { "clip", 8.0f }, { "filter", 7.0f } }, -12.0f, false, 0.0f },
+        { "fuzz.rind", "Harmonic lead", "Tone stage in, Curds up", "guitar", { { "curds", 8.0f }, { "tone", 5.0f }, { "mode", 2.0f } }, -10.2f, true, 2.0f },
+        { "fuzz.rind", "Cheese", "Starved: notes stick, sputter and break off", "guitar", { { "curds", 10.0f }, { "tone", 6.0f }, { "mode", 3.0f } }, -7.3f, false, 0.0f },
+        { "fuzz.rocker", "Half-way hollow", "Treadle in the middle, where the hole is", "guitar", { { "treadle", 5.0f } }, -8.7f, true, 0.0f },
+        { "fuzz.rocker", "Dark growl", "Heel down: all lows", "guitar", { { "treadle", 0.5f } }, -7.0f, false, 0.0f },
+        { "fuzz.merlin", "High solo", "Neck pickup, above the twelfth fret", "guitar", { { "drive", 7.0f }, { "octave", 1.0f } }, -6.8f, true, 2.0f },
+        { "fuzz.merlin", "Fuzz without the octave", "One diode lifted: a rough, bright fuzz", "guitar", { { "drive", 9.0f }, { "octave", 0.0f } }, -12.2f, false, 0.0f },
+        { "fuzz.ochre", "Tight round fuzz", "Input down a little, so that low strings stay clear", "guitar", { { "fuzz", 9.0f }, { "input", 5.0f }, { "contour", 7.0f } }, -9.5f, true, 0.0f },
+        { "fuzz.ochre", "Cleans up", "Fuzz up, guitar turned down: clear, with an edge", "guitar", { { "fuzz", 9.0f }, { "input", 8.0f }, { "guitar", 6.0f } }, -6.0f, false, 0.0f },
+        { "fuzz.forge", "First of its kind", "Torn attack, notes that stop by themselves", "guitar", { { "attack", 9.0f }, { "heat", 4.0f } }, -8.6f, true, 0.0f },
+        { "fuzz.forge", "Cold and sputtering", "Little Attack, cold transistors: only hard strokes get through", "guitar", { { "attack", 3.0f }, { "heat", 1.0f } }, -8.5f, false, 0.0f },
+        { "fuzz.bellows", "Fierce lead", "Attack up: fat, with endless sustain", "guitar", { { "attack", 9.0f } }, -7.0f, true, 2.0f },
+        { "fuzz.bellows", "Raw rhythm", "Attack down, a warm pedal", "guitar", { { "attack", 1.0f }, { "heat", 7.0f } }, -8.0f, false, 0.0f },
+        { "fuzz.tongs", "Glam riffs", "Tone past the middle, all the Fuzz", "guitar", { { "fuzz", 9.0f }, { "tone", 6.0f } }, -9.1f, true, 0.0f },
+        { "fuzz.tongs", "Thin and bright", "Tone all the way to the treble, for lines over a band", "guitar", { { "fuzz", 6.0f }, { "tone", 0.5f } }, -7.2f, false, 2.0f },
+        { "fuzz.tether", "Fifth and octave below", "Single notes: an octave and a fifth above, an octave below", "guitar", { { "times", 2.0f }, { "over", 1.0f }, { "speed", 1.0f }, { "lag", 1.0f } }, -8.5f, true, 0.0f },
+        { "fuzz.tether", "Slow slides", "The harmony travels from note to note", "guitar", { { "square", 4.0f }, { "multiplier", 8.0f }, { "divider", 4.0f }, { "times", 3.0f }, { "over", 2.0f }, { "speed", 0.0f }, { "lag", 5.0f }, { "response", 6.0f } }, -11.5f, false, 0.0f },
+        { "fuzz.ebb", "Backwards solo", "Every note rises from nothing, with the octave on it", "guitar", { { "swell", 5.0f }, { "swellOn", 1.0f }, { "octave", 1.0f } }, -9.9f, true, 0.0f },
+        { "fuzz.ebb", "Slow swells", "One long rise per chord, octave off", "guitar", { { "volume", 9.0f }, { "swell", 7.5f }, { "swellOn", 1.0f }, { "octave", 0.0f }, { "tone", 2.0f } }, -10.6f, false, 0.0f },
+        { "fuzz.triptych", "Round", "Face mode in the middle of its range", "guitar", { { "mode", 0.0f }, { "fuzz", 4.5f } }, -8.8f, true, 0.0f },
+        { "fuzz.triptych", "Thin American buzz", "MST mode for one-note riffs", "guitar", { { "mode", 1.0f }, { "fuzz", 4.0f } }, -12.6f, false, 0.0f },
+        { "fuzz.triptych", "Octave as it fades", "Octave mode, less Fuzz, high notes", "guitar", { { "mode", 2.0f }, { "fuzz", 3.0f } }, -4.9f, false, 2.0f },
+    };
+    return list;
+}

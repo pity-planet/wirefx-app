@@ -1,0 +1,398 @@
+[
+ {
+  "key": "anagram#ignissor",
+  "block": "dynamics.three-band",
+  "relation": "is",
+  "why": "The block is made from this effect's published controls: two crossovers, three full bands, clean and comp level. Filters and curves are ours because the original's are not published."
+ },
+ {
+  "key": "anagram#fet-compressor",
+  "block": "dynamics.fet-limiter",
+  "relation": "same-circuit",
+  "why": "It follows the UREI 1176 family; the block solves the 1176LN schematic, including the all-buttons state as its fifth ratio. Blend is the Mix control."
+ },
+ {
+  "key": "anagram#bus-compressor",
+  "block": "dynamics.bus-vca",
+  "relation": "same-circuit",
+  "why": "It follows the SSL console bus compressor; the block solves the timing and ratio networks of those cards. Its 1.5:1 step is not on the cards and is an added setting."
+ },
+ {
+  "key": "anagram#compressor-limiter",
+  "block": "dynamics.clean-comp",
+  "relation": "engine",
+  "why": "Closed general-purpose compressor. All its controls and ranges exist here; no measurement is published that separates it from other clean compressors."
+ },
+ {
+  "key": "anagram#noise-suppressor",
+  "block": "dynamics.two-step-expander",
+  "relation": "is",
+  "why": "Threshold and the two strengths are taken over with range and default. Slope and floor of Less and More are ours, they are not published."
+ },
+ {
+  "key": "anagram#nembrini-noise-gate",
+  "block": "dynamics.rack-shutter",
+  "relation": "is",
+  "why": "Threshold, Range and Gate with published ranges, meanings and defaults. The closing law and the amount of tube colour are ours."
+ },
+ {
+  "key": "boss-gx#comp-boss-comp",
+  "block": "dynamics.vca-sustain",
+  "relation": "same-circuit",
+  "why": "Named by BOSS as a model of the CS-3; the block solves that pedal's circuit. Direct Mix is the Mix control."
+ },
+ {
+  "key": "boss-gx#comp-d-comp",
+  "block": "dynamics.ota-squash",
+  "relation": "same-circuit",
+  "why": "Named by BOSS as a model of the MXR Dyna Comp. Attack, Tone and Direct Mix, which the pedal lacks, are added controls."
+ },
+ {
+  "key": "boss-gx#comp-orange",
+  "block": "dynamics.shunt-jfet",
+  "relation": "same-circuit",
+  "why": "Named by BOSS as modelled on the Dan Armstrong Orange Squeezer; the block solves that schematic. The extra knobs are added controls."
+ },
+ {
+  "key": "boss-gx#x-compressor",
+  "block": "dynamics.register-sustain",
+  "relation": "is",
+  "why": "BOSS's own multi-component sustainer. The block follows its published idea and controls; the band structure is ours."
+ },
+ {
+  "key": "boss-gx#feedbacker",
+  "block": "dynamics.feedback-note",
+  "relation": "is",
+  "why": "NORMAL and OSC modes, trigger, two rise times, two levels and vibrato follow the parameter guide. Pitch tracking and synthesis are ours."
+ },
+ {
+  "key": "boss-gx#slow-gear",
+  "block": "dynamics.slow-bow",
+  "relation": "same-circuit",
+  "why": "The guide does not name an original. BOSS uses the name of its own SG-1 pedal, whose circuit the block solves. That the digital version follows the pedal is an inference."
+ },
+ {
+  "key": "boss-gx#noise-suppressor",
+  "block": "dynamics.decay-keeper",
+  "relation": "is",
+  "why": "Threshold, Release and the choice of detection point follow the guide; the envelope-following law is ours."
+ },
+ {
+  "key": "boss-gx#x-bass-comp",
+  "block": "dynamics.register-bass",
+  "relation": "is",
+  "why": "Bass version with a threshold instead of a sustain control. Structure is ours, controls are the original's."
+ },
+ {
+  "key": "boss-gx#bass-slow-gear",
+  "block": "dynamics.slow-bow-bass",
+  "relation": "is",
+  "why": "Bass swell without an analogue original, so not the SG-1 circuit. Controls follow the guide; onset detection and curve are ours."
+ },
+ {
+  "key": "boss-gx#gx1-comp-stereo",
+  "block": "dynamics.pedal-voices",
+  "relation": "variant-setting",
+  "why": "One type of the BOSS compressor menu with the shared control panel and no analogue original. It is the neutral, stereo voice of the block. Voice = Stereo; this product has no Tone control, leave it at 0."
+ },
+ {
+  "key": "boss-gx#gx1-limiter-boss",
+  "block": "dynamics.lookahead-limiter",
+  "relation": "engine",
+  "why": "Closed stereo limiter with threshold, ratio, attack, release and level. The block has these controls; look-ahead is an addition and is switched off for the original's behaviour."
+ },
+ {
+  "key": "boss-gx#gx1-limiter-rack-160d",
+  "block": "dynamics.rms-vca",
+  "relation": "is",
+  "why": "Named by BOSS as a model of the dbx 160X; the block follows that unit's published gain law and RMS timing. The unit has no attack or release knob, so both map to Detector speed."
+ },
+ {
+  "key": "boss-gx#gx1-limiter-vtg-rack-u",
+  "block": "dynamics.fet-limiter-stereo",
+  "relation": "same-circuit",
+  "why": "Named by BOSS as a model of the UREI 1178; the block solves the 1178 schematic, which differs from the 1176LN. THRESHOLD maps to Input, because the unit's threshold is fixed. The unit has four ratios only."
+ },
+ {
+  "key": "boss-gt#comp-boss-comp",
+  "block": "dynamics.vca-sustain",
+  "relation": "same-circuit",
+  "why": "Named by BOSS as a model of the CS-3; the block solves that pedal's circuit. Direct Mix is the Mix control. The RATIO selector has no counterpart in the hardware and is not offered."
+ },
+ {
+  "key": "boss-gt#comp-x-comp",
+  "block": "dynamics.register-sustain",
+  "relation": "is",
+  "why": "The same BOSS process and control set as X-COMPRESSOR in the other series, so one block serves both."
+ },
+ {
+  "key": "boss-gt#comp-d-comp",
+  "block": "dynamics.ota-squash",
+  "relation": "same-circuit",
+  "why": "Named by BOSS as a model of the MXR Dyna Comp. Attack, Tone and Direct Mix are added controls; RATIO has no counterpart in the hardware and is not offered."
+ },
+ {
+  "key": "boss-gt#comp-orange",
+  "block": "dynamics.shunt-jfet",
+  "relation": "same-circuit",
+  "why": "Named by BOSS as modelled on the Dan Armstrong Orange Squeezer. RATIO has no counterpart in the hardware and is not offered."
+ },
+ {
+  "key": "boss-gt#comp-stereo-comp",
+  "block": "dynamics.pedal-voices",
+  "relation": "variant-setting",
+  "why": "One type of the BOSS compressor menu with the shared control panel and no analogue original. It is the neutral, stereo voice of the block. Voice = Stereo."
+ },
+ {
+  "key": "boss-gt#comp-x-bass-comp",
+  "block": "dynamics.register-bass",
+  "relation": "is",
+  "why": "The same BOSS process and control set as X-BASS COMPRESSOR in the other series."
+ },
+ {
+  "key": "boss-gt#ns-noise-suppressor",
+  "block": "dynamics.decay-keeper",
+  "relation": "is",
+  "why": "The same effect as in the other series. The third detection point, after the volume pedal, is host routing into the side chain."
+ },
+ {
+  "key": "boss-gt#fx-feedbacker",
+  "block": "dynamics.feedback-note",
+  "relation": "is",
+  "why": "NORMAL and OSC modes, trigger, two rise times, two levels and vibrato follow the parameter guide. Pitch tracking and synthesis are ours. The two product series describe the same effect."
+ },
+ {
+  "key": "boss-gt#fx-slow-gear",
+  "block": "dynamics.slow-bow",
+  "relation": "same-circuit",
+  "why": "The source entry infers the BOSS SG-1 from the name; the block solves that pedal's circuit. Level and a longer rise range are added controls."
+ },
+ {
+  "key": "boss-gt#fx-slow-gear-bass",
+  "block": "dynamics.slow-bow-bass",
+  "relation": "is",
+  "why": "Bass swell without an analogue original, so not the SG-1 circuit. Controls follow the guide; onset detection and curve are ours."
+ },
+ {
+  "key": "boss-gt#fx-mastering-fx-natural-comp",
+  "block": "dynamics.mastering",
+  "relation": "variant-setting",
+  "why": "One TYPE value of a single effect with the same three knobs. Type = Natural Comp: published as one that levels gently. The numbers of each type are ours."
+ },
+ {
+  "key": "boss-gt#fx-mastering-fx-mixer-comp",
+  "block": "dynamics.mastering",
+  "relation": "variant-setting",
+  "why": "One TYPE value of a single effect with the same three knobs. Type = Mixer Comp: published as one that holds down unwanted lows and highs. The numbers of each type are ours."
+ },
+ {
+  "key": "boss-gt#fx-mastering-fx-live-comp",
+  "block": "dynamics.mastering",
+  "relation": "variant-setting",
+  "why": "One TYPE value of a single effect with the same three knobs. Type = Live Comp: published as one that emphasises lows and highs. The numbers of each type are ours."
+ },
+ {
+  "key": "boss-gt#fx-mastering-fx-natural-lim",
+  "block": "dynamics.mastering",
+  "relation": "variant-setting",
+  "why": "One TYPE value of a single effect with the same three knobs. Type = Natural Lim: published as one that limits only signals above the level. The numbers of each type are ours."
+ },
+ {
+  "key": "boss-gt#fx-mastering-fx-hard-lim",
+  "block": "dynamics.mastering",
+  "relation": "variant-setting",
+  "why": "One TYPE value of a single effect with the same three knobs. Type = Hard Lim: published as one that limits strongly and evenly. The numbers of each type are ours."
+ },
+ {
+  "key": "boss-gt#fx-mastering-fx-solo",
+  "block": "dynamics.mastering",
+  "relation": "variant-setting",
+  "why": "One TYPE value of a single effect with the same three knobs. Type = Solo: published as one that brings the main range forward. The numbers of each type are ours."
+ },
+ {
+  "key": "boss-gt#fx-mastering-fx-acoustic",
+  "block": "dynamics.mastering",
+  "relation": "variant-setting",
+  "why": "One TYPE value of a single effect with the same three knobs. Type = Acoustic: published as one that emphasises mids to highs. The numbers of each type are ours."
+ },
+ {
+  "key": "boss-gt#fx-mastering-fx-rock",
+  "block": "dynamics.mastering",
+  "relation": "variant-setting",
+  "why": "One TYPE value of a single effect with the same three knobs. Type = Rock: published as one that sounds direct, with impact. The numbers of each type are ours."
+ },
+ {
+  "key": "boss-gt#fx-mastering-fx-low-boost",
+  "block": "dynamics.mastering",
+  "relation": "variant-setting",
+  "why": "One TYPE value of a single effect with the same three knobs. Type = Low Boost: published as one that emphasises lows. The numbers of each type are ours."
+ },
+ {
+  "key": "boss-gt#fx-mastering-fx-brighten",
+  "block": "dynamics.mastering",
+  "relation": "variant-setting",
+  "why": "One TYPE value of a single effect with the same three knobs. Type = Brighten: published as one that emphasises highs. The numbers of each type are ours."
+ },
+ {
+  "key": "boss-gt#x-comp-hi-band",
+  "block": "dynamics.pedal-voices",
+  "relation": "variant-setting",
+  "why": "One type of the BOSS compressor menu with the shared control panel and no analogue original. Published as acting harder on the highs. Voice = Hi-Band."
+ },
+ {
+  "key": "boss-gt#x-comp-light",
+  "block": "dynamics.pedal-voices",
+  "relation": "variant-setting",
+  "why": "One type of the BOSS compressor menu with the shared control panel and no analogue original. Published as a light effect. Voice = Light."
+ },
+ {
+  "key": "boss-gt#x-comp-fat",
+  "block": "dynamics.pedal-voices",
+  "relation": "variant-setting",
+  "why": "One type of the BOSS compressor menu with the shared control panel and no analogue original. Published as a mid lift when applied heavily. Voice = Fat."
+ },
+ {
+  "key": "boss-gt#x-comp-mild",
+  "block": "dynamics.pedal-voices",
+  "relation": "variant-setting",
+  "why": "One type of the BOSS compressor menu with the shared control panel and no analogue original. Published as a top end cut when applied heavily. Voice = Mild."
+ },
+ {
+  "key": "boss-gt#x-limiter-boss-limiter",
+  "block": "dynamics.lookahead-limiter",
+  "relation": "engine",
+  "why": "Closed stereo limiter with threshold, ratio, attack, release and level. The block has these controls; look-ahead is an addition and is switched off for the original's behaviour."
+ },
+ {
+  "key": "boss-gt#x-limiter-rack-160d",
+  "block": "dynamics.rms-vca",
+  "relation": "is",
+  "why": "Named by BOSS as a model of the dbx 160X; the block follows that unit's published gain law and RMS timing. The unit has no attack or release knob, so both map to Detector speed."
+ },
+ {
+  "key": "boss-gt#x-limiter-vtg-rack-u",
+  "block": "dynamics.fet-limiter-stereo",
+  "relation": "same-circuit",
+  "why": "Named by BOSS as a model of the UREI 1178; the block solves the 1178 schematic, which differs from the 1176LN. THRESHOLD maps to Input, because the unit's threshold is fixed. The unit has four ratios only."
+ },
+ {
+  "key": "boss-gt#x-bass-limiter-multi",
+  "block": "dynamics.multi-limiter",
+  "relation": "is",
+  "why": "One set of knobs for three separately limited bands, as published. Splits and per-band offsets are ours."
+ },
+ {
+  "key": "hx-effects#dynamics-deluxe-comp",
+  "block": "dynamics.clean-comp",
+  "relation": "engine",
+  "why": "Line 6 original with the standard set of studio controls. The block offers all of them including the side chain input; the internals of the original are not published."
+ },
+ {
+  "key": "hx-effects#dynamics-red-squeeze",
+  "block": "dynamics.ota-squash",
+  "relation": "same-circuit",
+  "why": "Model of the MXR Dyna Comp. Sensitivity is Sustain; Mix and Level exist."
+ },
+ {
+  "key": "hx-effects#dynamics-kinky-comp",
+  "block": "dynamics.ota-blend",
+  "relation": "is",
+  "why": "Follows the Xotic SP Compressor from its manual: three amounts, blend, volume, attack and release switches, high cut, pad. No schematic was found, so it is not a circuit block."
+ },
+ {
+  "key": "hx-effects#dynamics-ampeg-opto-comp",
+  "block": "dynamics.opto-bass",
+  "relation": "is",
+  "why": "Follows the Ampeg Opto Comp from its manual: ratio by knob position, release range, output range and pad. No component values are public."
+ },
+ {
+  "key": "hx-effects#dynamics-rochester-comp",
+  "block": "dynamics.peak-dual-release",
+  "relation": "is",
+  "why": "Follows the Ashly CLX-52 from its manuals: ranges, progressive knee, peak detection and double release. No legible schematic was found."
+ },
+ {
+  "key": "hx-effects#dynamics-la-studio-comp",
+  "block": "dynamics.optical-leveler",
+  "relation": "same-circuit",
+  "why": "Model of the Teletronix LA-2A; the block solves the values in the maker's manual and on the factory drawing, the Limit switch included. The light cell is a fitted model."
+ },
+ {
+  "key": "hx-effects#dynamics-3-band-comp",
+  "block": "dynamics.three-band",
+  "relation": "engine",
+  "why": "Closed three-band compressor. Its nine controls are a subset of this block's; its fixed ratio and times are not published, so they are set by ear with the per-band controls."
+ },
+ {
+  "key": "hx-effects#dynamics-noise-gate",
+  "block": "dynamics.soft-gate",
+  "relation": "is",
+  "why": "Threshold, Decay and Level as in the original; opening time and hysteresis are ours."
+ },
+ {
+  "key": "hx-effects#dynamics-hard-gate",
+  "block": "dynamics.hard-gate",
+  "relation": "is",
+  "why": "Open and close thresholds, Hold, Decay and Level as in the original. Side chain filter, range and external input are additions."
+ },
+ {
+  "key": "hx-effects#dynamics-horizon-gate",
+  "block": "dynamics.tight-gate",
+  "relation": "is",
+  "why": "Follows the gate section of the Horizon Devices Precision Drive as described: one knob from loose to hard, extended range to -90 dB. Its circuit is not public."
+ },
+ {
+  "key": "hx-effects#dynamics-autoswell",
+  "block": "dynamics.auto-swell",
+  "relation": "is",
+  "why": "Threshold, Attack, Decay and Level as in the original; fade shape and re-arm rule are ours."
+ },
+ {
+  "key": "hx-effects#dynamics-feedbacker",
+  "block": "dynamics.feedback-harmonics",
+  "relation": "is",
+  "why": "The twelve feedback types, thresholds, reference choice, retrigger, dry kill and trails follow the release notes. The analysis and synthesis are ours."
+ },
+ {
+  "key": "hx-effects#dynamics-tube-comp-legacy",
+  "block": "dynamics.optical-leveler",
+  "relation": "same-circuit",
+  "why": "Older model of the Teletronix LA-2A with two knobs. Its Threshold runs against Peak Reduction, and it adds automatic make-up; set Peak Reduction and Gain by hand here."
+ },
+ {
+  "key": "hx-effects#dynamics-red-comp-legacy",
+  "block": "dynamics.ota-squash",
+  "relation": "same-circuit",
+  "why": "Older model of the same pedal, the MXR Dyna Comp, with its two original knobs."
+ },
+ {
+  "key": "hx-effects#dynamics-blue-comp-legacy",
+  "block": "dynamics.photo-sustain",
+  "relation": "same-circuit",
+  "why": "Model of the BOSS CS-1 with the treble switch off; the block solves the factory schematic. Mode = Normal."
+ },
+ {
+  "key": "hx-effects#dynamics-blue-comp-treb-legacy",
+  "block": "dynamics.photo-sustain",
+  "relation": "variant-setting",
+  "why": "The same BOSS CS-1 with its switch in the other position, which selects another gain leg. Mode = Treble."
+ },
+ {
+  "key": "hx-effects#dynamics-vetta-comp-legacy",
+  "block": "dynamics.fixed-slope",
+  "relation": "is",
+  "why": "Fixed 2.35:1 ratio, threshold on the Sensitivity knob from -9 to -56 dB, up to 12 dB of level: all published. Attack, release and knee are ours. It is the clean compressor behind this effect's own knob: set to the same numbers, both give the same signal."
+ },
+ {
+  "key": "hx-effects#dynamics-vetta-juice-legacy",
+  "block": "dynamics.rising-slope",
+  "relation": "is",
+  "why": "Fixed -40 dB threshold, ratio from 1.5:1 to 20:1, up to 30 dB of level: all published. Attack and release are ours. It is the clean compressor behind this effect's own knob: set to the same numbers, both give the same signal."
+ },
+ {
+  "key": "hx-effects#dynamics-boost-comp-legacy",
+  "block": "dynamics.boost-comp",
+  "relation": "is",
+  "why": "The MXR Micro Amp stage is solved from its values. The added tone controls and Dyna Comp-like compression are closed, so the block as a whole is behavioural."
+ }
+]

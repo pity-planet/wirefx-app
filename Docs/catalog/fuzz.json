@@ -1,0 +1,182 @@
+[
+ {
+  "key": "anagram#duality-fuzz",
+  "block": "fuzz.fork",
+  "relation": "is",
+  "why": "Same original. No public circuit, so the block follows its published controls: gated sawtooth against high-gain fuzz on one knob, low-pass, level, clean blend."
+ },
+ {
+  "key": "anagram#green-pirate-fuzz",
+  "block": "fuzz.peat",
+  "relation": "is",
+  "why": "The green Russian version with its own value set; Tone Enable and Blend of the source are extra controls of the block."
+ },
+ {
+  "key": "anagram#mood-fuzz",
+  "block": "fuzz.kelp",
+  "relation": "is",
+  "why": "Same original. No public circuit; built from the published controls and descriptions, including the two switches of the hardware. The way its sawtooth is made is our own."
+ },
+ {
+  "key": "anagram#fuzzodon",
+  "block": "fuzz.workbench",
+  "relation": "engine",
+  "why": "A design of its maker without a hardware model, and neither its controls nor its behaviour are published. The configurable fuzz stands in for it; it is not a model of it."
+ },
+ {
+  "key": "boss-gx#fuzz-oct",
+  "block": "fuzz.wisp",
+  "relation": "is",
+  "why": "Closed digital effect with published controls and one-line descriptions. Same type name and controls as on the GT-1000."
+ },
+ {
+  "key": "boss-gx#fuzz-60s",
+  "block": "fuzz.shale",
+  "relation": "is",
+  "why": "The guide names only FUZZFACE. A factory patch text of the same maker calls its model a late sixties fuzz, which points to the silicon unit; the germanium unit is fuzz.clay."
+ },
+ {
+  "key": "boss-gx#fuzz-muff",
+  "block": "fuzz.marl",
+  "relation": "is",
+  "why": "The guide names only the Big Muff Pi, no version. The red and black version 3 is taken as the plain Big Muff Pi because the triangle, violet and Russian versions have entries of their own."
+ },
+ {
+  "key": "boss-gx#bass-fuzz",
+  "block": "fuzz.trench",
+  "relation": "is",
+  "why": "Closed digital effect, published controls, described only as tuned for basses."
+ },
+ {
+  "key": "boss-gt#dist-oct-fuzz",
+  "block": "fuzz.wisp",
+  "relation": "is",
+  "why": "Same type and controls as on the GX-100. The ME-90 guide names the Octavia as its type and mentions an added octave-up tone, which is what the block does."
+ },
+ {
+  "key": "boss-gt#dist-60s-fuzz",
+  "block": "fuzz.shale",
+  "relation": "is",
+  "why": "Same model as on the GX-100, see there."
+ },
+ {
+  "key": "boss-gt#dist-muff-fuzz",
+  "block": "fuzz.marl",
+  "relation": "is",
+  "why": "Same model as on the GX-100, see there."
+ },
+ {
+  "key": "boss-gt#dist-bass-fuzz",
+  "block": "fuzz.trench",
+  "relation": "is",
+  "why": "Same model as on the GX-100, see there."
+ },
+ {
+  "key": "boss-gt#x-custom-od-custom-od-ds-fuzz",
+  "block": "fuzz.workbench",
+  "relation": "is",
+  "why": "The block carries the complete published control set of this effect with FUZZ as base type."
+ },
+ {
+  "key": "hx-effects#distortion-arbitrator-fuzz",
+  "block": "fuzz.clay",
+  "relation": "is",
+  "why": "Named after the Arbiter unit, the maker's name of the germanium period; the silicon units were sold as Dallas-Arbiter."
+ },
+ {
+  "key": "hx-effects#distortion-pocket-fuzz",
+  "block": "fuzz.reed",
+  "relation": "is",
+  "why": "Same original, circuit solved from two agreeing schematics."
+ },
+ {
+  "key": "hx-effects#distortion-bighorn-fuzz",
+  "block": "fuzz.heather",
+  "relation": "is",
+  "why": "1973 Ram's Head. The violet circuit traced from eight identical 1973 units is used; other 1973 value sets exist."
+ },
+ {
+  "key": "hx-effects#distortion-triangle-fuzz",
+  "block": "fuzz.loam",
+  "relation": "is",
+  "why": "Same original, most common triangle circuit."
+ },
+ {
+  "key": "hx-effects#distortion-dark-dove-fuzz",
+  "block": "fuzz.peat",
+  "relation": "same-circuit",
+  "why": "Named only as Russian Big Muff. Green bubble-font, black and small-box Russian units share one traced circuit, so it is the same block as the green Russian entry."
+ },
+ {
+  "key": "hx-effects#distortion-ballistic-fuzz",
+  "block": "fuzz.tuff",
+  "relation": "same-circuit",
+  "why": "The ICBM is documented as a replica of the op-amp Big Muff of 1978, not a four-transistor version; the block solves that circuit."
+ },
+ {
+  "key": "hx-effects#distortion-industrial-fuzz",
+  "block": "fuzz.geyser",
+  "relation": "is",
+  "why": "Same original, five controls; the Oscillator control of the source is the self-oscillation of the circuit itself."
+ },
+ {
+  "key": "hx-effects#distortion-tycoctavia-fuzz",
+  "block": "fuzz.kestrel",
+  "relation": "is",
+  "why": "Same original, with its transformer and rectifier."
+ },
+ {
+  "key": "hx-effects#distortion-wringer-fuzz",
+  "block": "fuzz.quarry",
+  "relation": "is",
+  "why": "The original is one band's modified FZ-2. The stock circuit is solved; what was modified is not published, so the modification is not in the block."
+ },
+ {
+  "key": "hx-effects#distortion-thrifter-fuzz",
+  "block": "fuzz.tinder",
+  "relation": "is",
+  "why": "Digital original of its maker. Built from the six published control names; no measurement or description to compare with."
+ },
+ {
+  "key": "hx-effects#distortion-xenomorph-fuzz",
+  "block": "fuzz.siren",
+  "relation": "is",
+  "why": "Same original. No public circuit; follows the controls of the hardware and of the model."
+ },
+ {
+  "key": "hx-effects#distortion-facial-fuzz-legacy",
+  "block": "fuzz.clay",
+  "relation": "is",
+  "why": "The manual of the first unit with this model names an early germanium Arbiter Fuzz Face. The three-band equaliser of the source is an extra of the block, flat at centre."
+ },
+ {
+  "key": "hx-effects#distortion-jumbo-fuzz-legacy",
+  "block": "fuzz.anvil",
+  "relation": "is",
+  "why": "The manual names the Vox Tone Bender without a version; the two-transistor Vox unit is the one with public values. Equaliser as an extra."
+ },
+ {
+  "key": "hx-effects#distortion-fuzz-pi-legacy",
+  "block": "fuzz.loam",
+  "relation": "same-circuit",
+  "why": "The manual of the first unit with this model points at the triangle version. Equaliser as an extra; the Mid knob of the source is the original's tone control."
+ },
+ {
+  "key": "hx-effects#distortion-jet-fuzz-legacy",
+  "block": "fuzz.contrail",
+  "relation": "is",
+  "why": "Same original. Fuzz, clipper and tone taps are solved from the maker's service notes; the eight all-pass stages use the noted values with the JFETs as resistors that follow the gate voltage. Drive is added because the source has it and the hardware does not."
+ },
+ {
+  "key": "hx-effects#distortion-sub-oct-fuzz-legacy",
+  "block": "fuzz.fjord",
+  "relation": "is",
+  "why": "The source is itself only inspired by the original and uses its own fuzz. Architecture and chip types are public, values were not found, so the block is behavioural: exact division of the played pitch by two and four, with the level of the note."
+ },
+ {
+  "key": "hx-effects#distortion-octave-fuzz-legacy",
+  "block": "fuzz.kestrel",
+  "relation": "is",
+  "why": "Same original; equaliser as an extra."
+ }
+]

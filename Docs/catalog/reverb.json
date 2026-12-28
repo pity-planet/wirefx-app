@@ -1,0 +1,320 @@
+[
+ {
+  "key": "anagram#room-reverb",
+  "block": "reverb.small-space",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, short dense room with clear first reflections, tuned to stay out of the way of a bass. Trails starts switched on here, off on the original: a block is not told that it is bypassed, it takes a completely silent input for that."
+ },
+ {
+  "key": "anagram#plate-reverb",
+  "block": "reverb.quick-sheet",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, plate that is dense almost at once and stays bright. Trails starts switched on here, off on the original: a block is not told that it is bypassed, it takes a completely silent input for that."
+ },
+ {
+  "key": "anagram#hall-reverb",
+  "block": "reverb.long-space",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, hall that builds in two steps: a small network fills a large one. Trails starts switched on here, off on the original: a block is not told that it is bypassed, it takes a completely silent input for that."
+ },
+ {
+  "key": "anagram#shimmer-reverb",
+  "block": "reverb.overtone",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, long reverb with one pitch voice in the tail, dark or bright. Trails starts switched on here, off on the original: a block is not told that it is bypassed, it takes a completely silent input for that."
+ },
+ {
+  "key": "anagram#spring-reverb",
+  "block": "reverb.loose-coil",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, two springs that can be stretched: Length and Tension change the coil itself. Trails starts switched on here, off on the original: a block is not told that it is bypassed, it takes a completely silent input for that."
+ },
+ {
+  "key": "boss-gx#reverb-hall-s",
+  "block": "reverb.open-hall",
+  "relation": "variant-setting",
+  "why": "Same type of the same maker with the same description, but only time, density, pre-delay, cut filters and levels. Set Tone, Low Damp, High Damp, Mod Depth and both Duck controls to 0."
+ },
+ {
+  "key": "boss-gx#reverb-hall-m",
+  "block": "reverb.mellow-hall",
+  "relation": "variant-setting",
+  "why": "Same type of the same maker with the same description, but only time, density, pre-delay, cut filters and levels. Set Tone, Low Damp, High Damp, Mod Depth and both Duck controls to 0."
+ },
+ {
+  "key": "boss-gx#reverb-plate",
+  "block": "reverb.bright-sheet",
+  "relation": "variant-setting",
+  "why": "Same type of the same maker with the same description, but only time, density, pre-delay, cut filters and levels. Set Tone, Low Damp, High Damp, Mod Depth and both Duck controls to 0."
+ },
+ {
+  "key": "boss-gx#reverb-room",
+  "block": "reverb.warm-room",
+  "relation": "variant-setting",
+  "why": "Same type of the same maker with the same description, but only time, density, pre-delay, cut filters and levels. Set Tone, Low Damp, High Damp, Mod Depth and both Duck controls to 0. Size Small."
+ },
+ {
+  "key": "boss-gx#reverb-studio",
+  "block": "reverb.off-mic",
+  "relation": "variant-setting",
+  "why": "The GX manual describes STUDIO word for word like AMBIENCE of REVERB PLUS. Tone, damping, modulation and ducking at 0."
+ },
+ {
+  "key": "boss-gx#reverb-plus-hall-s",
+  "block": "reverb.open-hall",
+  "relation": "same-circuit",
+  "why": "BOSS describes this type with the same words and the same ranges in both units. That the code is identical is not published."
+ },
+ {
+  "key": "boss-gx#reverb-plus-hall-m",
+  "block": "reverb.mellow-hall",
+  "relation": "same-circuit",
+  "why": "BOSS describes this type with the same words and the same ranges in both units. That the code is identical is not published."
+ },
+ {
+  "key": "boss-gx#reverb-plus-plate",
+  "block": "reverb.bright-sheet",
+  "relation": "same-circuit",
+  "why": "BOSS describes this type with the same words and the same ranges in both units. That the code is identical is not published."
+ },
+ {
+  "key": "boss-gx#reverb-plus-room-s",
+  "block": "reverb.warm-room",
+  "relation": "same-circuit",
+  "why": "BOSS describes this type with the same words and the same ranges in both units. That the code is identical is not published."
+ },
+ {
+  "key": "boss-gx#reverb-plus-room-l",
+  "block": "reverb.warm-room",
+  "relation": "variant-setting",
+  "why": "The manual defines ROOM L only as a room larger than ROOM S. Size Large uses its own geometry, reflections and delays."
+ },
+ {
+  "key": "boss-gx#reverb-plus-ambience",
+  "block": "reverb.off-mic",
+  "relation": "same-circuit",
+  "why": "BOSS describes this type with the same words and the same ranges in both units. That the code is identical is not published."
+ },
+ {
+  "key": "boss-gx#reverb-plus-spring",
+  "block": "reverb.combo-spring",
+  "relation": "same-circuit",
+  "why": "BOSS describes this type with the same words and the same ranges in both units. That the code is identical is not published."
+ },
+ {
+  "key": "boss-gx#shimmer-reverb",
+  "block": "reverb.twin-voice",
+  "relation": "same-circuit",
+  "why": "Two pitch shifters with the same ranges and level controls as in the GT-1000 type, nearly the same description. That the code is identical is not published."
+ },
+ {
+  "key": "boss-gt#reverb-hall1",
+  "block": "reverb.open-hall",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, rectangular concert hall with audible side reflections, an open gap before the tail and little treble loss."
+ },
+ {
+  "key": "boss-gt#reverb-hall2",
+  "block": "reverb.mellow-hall",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, soft hall: no single reflection stands out, the tail grows in slowly and loses its treble early."
+ },
+ {
+  "key": "boss-gt#reverb-plate",
+  "block": "reverb.bright-sheet",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, steel plate: treble arrives before bass, no reflections, metallic upper range."
+ },
+ {
+  "key": "boss-gt#reverb-room1",
+  "block": "reverb.warm-room",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, furnished room in two sizes, computed from its walls."
+ },
+ {
+  "key": "boss-gt#reverb-room2",
+  "block": "reverb.warm-room",
+  "relation": "variant-setting",
+  "why": "The manual defines ROOM2 only as a room larger than ROOM1. Size Large uses its own geometry, reflections and delays."
+ },
+ {
+  "key": "boss-gt#reverb-ambience",
+  "block": "reverb.off-mic",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, pair of distant microphones in a treated live room: depth, hardly a tail."
+ },
+ {
+  "key": "boss-gt#reverb-spring",
+  "block": "reverb.combo-spring",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, spring tank as built into a guitar amplifier: two long springs behind thin-sounding drive and return stages. Below 5 Density fades out the second spring, above 5 it adds a third."
+ },
+ {
+  "key": "boss-gt#reverb-shimmer",
+  "block": "reverb.twin-voice",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, reverb with two freely tuned pitch voices, each with its own level."
+ },
+ {
+  "key": "boss-gt#reverb-dual",
+  "block": "reverb.two-spaces",
+  "relation": "is",
+  "why": "Own block: two independent units, each hall, plate or room, with the shared controls of the original. The three types are the networks of our own hall, plate and room blocks."
+ },
+ {
+  "key": "boss-gt#x-reverb-modulate-reverb",
+  "block": "reverb.swirl-hall",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, hall whose tail is gently chorused."
+ },
+ {
+  "key": "hx-effects#reverb-dynamic-hall",
+  "block": "reverb.motion-hall",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, neutral large hall in three sizes; random movement of the walls hides the resonances, decay up to infinite."
+ },
+ {
+  "key": "hx-effects#reverb-dynamic-plate",
+  "block": "reverb.motion-plate",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, very dense, neutral plate whose tension seems to change slowly."
+ },
+ {
+  "key": "hx-effects#reverb-dynamic-room",
+  "block": "reverb.motion-room",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, short room with a separate level for the first reflections; the shape of the room shifts slowly."
+ },
+ {
+  "key": "hx-effects#reverb-dynamic-ambience",
+  "block": "reverb.near-air",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, openness around the amplifier without an audible reverb; cheap to run."
+ },
+ {
+  "key": "hx-effects#reverb-dynamic-bloom",
+  "block": "reverb.slow-bloom",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, the reverb opens after the note, in three speeds, and steps back while you play."
+ },
+ {
+  "key": "hx-effects#reverb-shimmer",
+  "block": "reverb.halo",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, two pitch voices recirculate inside a large hall; a tight and a broad version."
+ },
+ {
+  "key": "hx-effects#reverb-hot-springs",
+  "block": "reverb.drip-tank",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, spring tank with a continuous number of springs and a control for the drip."
+ },
+ {
+  "key": "hx-effects#reverb-nonlinear",
+  "block": "reverb.shaped-tail",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, tail with a drawn envelope: gated, reversed or swelling, and then silence."
+ },
+ {
+  "key": "hx-effects#reverb-glitz",
+  "block": "reverb.glint-bloom",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, blooming reverb with a second modulation that only touches the upper part of the tail."
+ },
+ {
+  "key": "hx-effects#reverb-ganymede",
+  "block": "reverb.orbit-hall",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, hall with a deep, slow modulation that circles between the sides."
+ },
+ {
+  "key": "hx-effects#reverb-searchlights",
+  "block": "reverb.sky-wash",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, endless soft wash in which single notes dissolve."
+ },
+ {
+  "key": "hx-effects#reverb-plateaux",
+  "block": "reverb.interval-tank",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, two interval voices, shifted before the reverb, inside it, or both."
+ },
+ {
+  "key": "hx-effects#reverb-double-tank",
+  "block": "reverb.twin-loop",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, plate-like reverb from two tanks that feed each other, with modulation."
+ },
+ {
+  "key": "hx-effects#reverb-plate-legacy",
+  "block": "reverb.studio-plate",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, compact studio plate: thick at once, plain controls."
+ },
+ {
+  "key": "hx-effects#reverb-room-legacy",
+  "block": "reverb.echo-chamber",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, hard-walled studio echo chamber: mostly early reflections."
+ },
+ {
+  "key": "hx-effects#reverb-chamber-legacy",
+  "block": "reverb.stairwell",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, long, narrow, hard space: a hallway or stairwell."
+ },
+ {
+  "key": "hx-effects#reverb-hall-legacy",
+  "block": "reverb.big-space",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, gymnasium to cathedral with a strong tail; a Ducking control keeps it down while you play."
+ },
+ {
+  "key": "hx-effects#reverb-echo-legacy",
+  "block": "reverb.repeat-haze",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, soft echo inside a reverb: the repeats stay audible while they fade."
+ },
+ {
+  "key": "hx-effects#reverb-tile-legacy",
+  "block": "reverb.tiled-bath",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, small tiled room: crisp separate reflections, treble that hardly fades."
+ },
+ {
+  "key": "hx-effects#reverb-cave-legacy",
+  "block": "reverb.deep-cavern",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, two connected caverns: you stand in the near one and hear the deep one answer."
+ },
+ {
+  "key": "hx-effects#reverb-ducking-legacy",
+  "block": "reverb.big-space",
+  "relation": "variant-setting",
+  "why": "The pedal guide says this type is built with the Hall model plus ducking. Ducking at 70 percent."
+ },
+ {
+  "key": "hx-effects#reverb-octo-legacy",
+  "block": "reverb.octave-haze",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, ambient space whose tail fills up with octaves; made for volume swells."
+ },
+ {
+  "key": "hx-effects#reverb-63-spring-legacy",
+  "block": "reverb.brown-tank",
+  "relation": "is",
+  "why": "Built from the factory schematic of the 1963 unit this model is based on. The tank is a waveguide with published delays and an assumed transition frequency. Resistors, capacitors, pots and driver valves are solved from the 1963 schematic; the spring tank is a waveguide model."
+ },
+ {
+  "key": "hx-effects#reverb-spring-legacy",
+  "block": "reverb.boxed-springs",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, studio spring unit: long, even and wide, without the splash of an amplifier tank."
+ },
+ {
+  "key": "hx-effects#reverb-particle-verb-legacy",
+  "block": "reverb.grain-pad",
+  "relation": "is",
+  "why": "Own block. Closed algorithm: follows the published controls and description, turns a chord into a moving pad made of small grains."
+ }
+]

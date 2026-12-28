@@ -1,0 +1,36 @@
+# What the public source tree leaves out. Read by export.js and check.js through git
+# (core.attributesFile), so .git and .gitattributes stay as they are.
+# Write /folder/** for a folder: the pattern has to match the files themselves.
+
+/Kit/**            export-ignore
+/Release/**        export-ignore
+/build/**          export-ignore
+
+# Scripts for one computer only, with its folders written into them.
+/tools/dev/**      export-ignore
+
+# Notes on other makers' products, with text and links from their pages.
+# They are not needed to build. See Docs/open-source/RELEASE.md, "Decisions".
+/research/**       export-ignore
+
+# Loose files that a test left in the root.
+/own*.cpp          export-ignore
+
+*.obj              export-ignore
+*.pdb              export-ignore
+
+# Notes from one session to the next, with quotations from makers' pages, and the rules for them.
+/Docs/handover/**            export-ignore
+/CLAUDE.md                   export-ignore
+/Docs/상용_제품_비교.md        export-ignore
+/Docs/제품_철학.md             export-ignore
+/Docs/UI_DECISIONS.md        export-ignore
+/Docs/design/**              export-ignore
+
+# Guides whose pictures still carry the old line of rights.
+/Docs/guide/**               export-ignore
+/Docs/*.pdf                  export-ignore
+/Docs/brand/**               export-ignore
+/scripts/make-zip.sh          export-ignore
+/Docs/open-source/RELEASE.md  export-ignore
+/Docs/OPEN_ITEMS.md           export-ignore

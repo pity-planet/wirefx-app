@@ -1,0 +1,79 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": { "major": 3, "minor": 25, "patch": 0 },
+  "configurePresets": [
+    {
+      "name": "windows",
+      "hidden": true,
+      "generator": "Ninja",
+      "architecture": { "value": "x64", "strategy": "external" },
+      "binaryDir": "$env{LOCALAPPDATA}/ModularRig/build/${presetName}",
+      "cacheVariables": { "CMAKE_C_COMPILER": "cl", "CMAKE_CXX_COMPILER": "cl" },
+      "condition": { "type": "equals", "lhs": "${hostSystemName}", "rhs": "Windows" }
+    },
+    {
+      "name": "windows-release",
+      "displayName": "Windows, Release",
+      "inherits": "windows",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "Release" }
+    },
+    {
+      "name": "windows-debug",
+      "displayName": "Windows, Debug",
+      "inherits": "windows",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "Debug" }
+    },
+    {
+      "name": "macos",
+      "hidden": true,
+      "generator": "Unix Makefiles",
+      "binaryDir": "$env{HOME}/Library/Caches/ModularRig/build/${presetName}",
+      "condition": { "type": "equals", "lhs": "${hostSystemName}", "rhs": "Darwin" }
+    },
+    {
+      "name": "macos-universal",
+      "displayName": "macOS, Release, Apple silicon and Intel",
+      "inherits": "macos",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "Release", "MR_UNIVERSAL": "ON" }
+    },
+    {
+      "name": "macos-release",
+      "displayName": "macOS, Release, this Mac only",
+      "inherits": "macos",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "Release" }
+    },
+    {
+      "name": "macos-debug",
+      "displayName": "macOS, Debug, this Mac only",
+      "inherits": "macos",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "Debug" }
+    }
+  ],
+  "buildPresets": [
+    { "name": "windows-release", "configurePreset": "windows-release" },
+    { "name": "windows-debug", "configurePreset": "windows-debug" },
+    { "name": "macos-universal", "configurePreset": "macos-universal", "jobs": 8 },
+    { "name": "macos-release", "configurePreset": "macos-release", "jobs": 8 },
+    { "name": "macos-debug", "configurePreset": "macos-debug", "jobs": 8 }
+  ],
+  "testPresets": [
+    {
+      "name": "windows-release",
+      "configurePreset": "windows-release",
+      "output": { "outputOnFailure": true },
+      "filter": { "exclude": { "label": "bench|open" } }
+    },
+    {
+      "name": "windows-bench",
+      "configurePreset": "windows-release",
+      "output": { "verbosity": "verbose" },
+      "filter": { "include": { "label": "bench" } }
+    },
+    {
+      "name": "macos-universal",
+      "configurePreset": "macos-universal",
+      "output": { "outputOnFailure": true },
+      "filter": { "exclude": { "label": "bench|open" } }
+    }
+  ]
+}

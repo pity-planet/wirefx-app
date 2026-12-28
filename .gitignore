@@ -1,0 +1,5 @@
+/Release/
+/build/
+*.obj
+Kit/
+.DS_Store

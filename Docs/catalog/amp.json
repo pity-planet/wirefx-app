@@ -1,0 +1,2300 @@
+[
+ {
+  "key": "anagram#victory-the-deputy",
+  "block": "amp.compact-british-25",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "anagram#leonardo-deluxe",
+  "block": "amp.black-panel-22",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "anagram#leonardo-twin",
+  "block": "amp.black-panel-85",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "anagram#admiral-supreme-drive",
+  "block": "amp.london-100",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "anagram#hiwoltt-103",
+  "block": "amp.high-headroom-100",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "anagram#admiral-jjm800",
+  "block": "amp.master-lead-100",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "anagram#magner-delicacy-blue",
+  "block": "amp.rapture-blue",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "anagram#magner-delicacy-red",
+  "block": "amp.rapture-red",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "anagram#patchless-c-iii-emerald",
+  "block": "amp.class-a-30",
+  "relation": "variant-setting",
+  "why": "Channel = One; the same amplifier as the other entries of this block; one source names a C-20 of the same family. Circuit: netlist of the original."
+ },
+ {
+  "key": "anagram#patchless-c-iii-crimson",
+  "block": "amp.class-a-30",
+  "relation": "variant-setting",
+  "why": "Channel = Two; the same amplifier as the other entries of this block; one source names a C-20 of the same family. Circuit: netlist of the original."
+ },
+ {
+  "key": "anagram#pheobe-siso",
+  "block": "amp.block-letter-120",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "anagram#infante-triode-current",
+  "block": "amp.twin-rectifier-100",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "anagram#fruity-rv100",
+  "block": "amp.thick-british-100",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "anagram#kingpin-royal-mkii-lead",
+  "block": "amp.two-era-20",
+  "relation": "variant-setting",
+  "why": "Channel = Lead; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "anagram#kingpin-royal-mkii-rhythm",
+  "block": "amp.two-era-20",
+  "relation": "variant-setting",
+  "why": "Channel = Rhythm; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "anagram#fortress-kolossus",
+  "block": "amp.extended-range-50",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "anagram#panzer-v44",
+  "block": "amp.four-voice-100",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "anagram#seattle-sea-100",
+  "block": "amp.saturation-100",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "anagram#engl-fireball-100",
+  "block": "amp.tight-german-100",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "boss-gx#amp-transparent",
+  "block": "amp.full-range-clean",
+  "relation": "is",
+  "why": "follows this entry, a design of its maker without a hardware original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gx#amp-natural",
+  "block": "amp.even-clean",
+  "relation": "is",
+  "why": "follows this entry, a design of its maker without a hardware original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gx#amp-boutique",
+  "block": "amp.picked-crunch",
+  "relation": "is",
+  "why": "follows this entry, a design of its maker without a hardware original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gx#amp-supreme",
+  "block": "amp.big-cab-crunch",
+  "relation": "is",
+  "why": "follows this entry, a design of its maker without a hardware original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gx#amp-maximum",
+  "block": "amp.vintage-plus",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gx#amp-juggernaut",
+  "block": "amp.wall-of-iron",
+  "relation": "is",
+  "why": "follows this entry, a design of its maker without a hardware original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gx#amp-x-crunch",
+  "block": "amp.string-clear-crunch",
+  "relation": "is",
+  "why": "follows this entry, a design of its maker without a hardware original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gx#amp-x-hi-gain",
+  "block": "amp.wide-gain",
+  "relation": "is",
+  "why": "follows this entry, a design of its maker without a hardware original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gx#amp-x-modded",
+  "block": "amp.core-gain",
+  "relation": "is",
+  "why": "follows this entry, a design of its maker without a hardware original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gx#amp-x-ultra",
+  "block": "amp.dense-mid-gain",
+  "relation": "is",
+  "why": "follows this entry, a design of its maker without a hardware original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gx#amp-x-optima",
+  "block": "amp.mix-ready-gain",
+  "relation": "is",
+  "why": "follows this entry, a design of its maker without a hardware original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gx#amp-x-titan",
+  "block": "amp.hard-edge-gain",
+  "relation": "is",
+  "why": "follows this entry, a design of its maker without a hardware original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gx#amp-jc-120",
+  "block": "amp.transistor-chorus-120",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gx#amp-twin-combo",
+  "block": "amp.black-panel-85",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gx#amp-deluxe-combo",
+  "block": "amp.black-panel-22",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gx#amp-tweed-combo",
+  "block": "amp.four-ten-tweed",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gx#amp-diamond",
+  "block": "amp.top-boost-30",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gx#amp-brit-stack",
+  "block": "amp.london-100",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gx#amp-recti-stack",
+  "block": "amp.twin-rectifier-100",
+  "relation": "variant-setting",
+  "why": "Mode = Modern; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gx#amp-match-combo",
+  "block": "amp.class-a-30",
+  "relation": "variant-setting",
+  "why": "Channel = One; the same amplifier as the other entries of this block; the source says left input. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gx#amp-bg-combo",
+  "block": "amp.small-cascade-combo",
+  "relation": "variant-setting",
+  "why": "Treble shift = Off; the same amplifier as the other entries of this block. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "boss-gx#amp-orng-stack",
+  "block": "amp.thick-british-100",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "boss-gx#amp-bgnr-ub-metal",
+  "block": "amp.over-the-top-100",
+  "relation": "variant-setting",
+  "why": "Channel = High gain; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#amp-transparent",
+  "block": "amp.full-range-clean",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#amp-natural",
+  "block": "amp.even-clean",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#amp-boutique",
+  "block": "amp.picked-crunch",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#amp-supreme",
+  "block": "amp.big-cab-crunch",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#amp-maximum",
+  "block": "amp.vintage-plus",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#amp-juggernaut",
+  "block": "amp.wall-of-iron",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#amp-x-crunch",
+  "block": "amp.string-clear-crunch",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#amp-x-hi-gain",
+  "block": "amp.wide-gain",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#amp-x-modded",
+  "block": "amp.core-gain",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#amp-jc-120",
+  "block": "amp.transistor-chorus-120",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#amp-twin-combo",
+  "block": "amp.black-panel-85",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#amp-deluxe-combo",
+  "block": "amp.black-panel-22",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#amp-tweed-combo",
+  "block": "amp.four-ten-tweed",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#amp-diamond-amp",
+  "block": "amp.top-boost-30",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#amp-brit-stack",
+  "block": "amp.london-100",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#amp-recti-stack",
+  "block": "amp.twin-rectifier-100",
+  "relation": "variant-setting",
+  "why": "Mode = Modern; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#amp-match-combo",
+  "block": "amp.class-a-30",
+  "relation": "variant-setting",
+  "why": "Channel = One; the same amplifier as the other entries of this block; the source says left input. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#amp-bg-combo",
+  "block": "amp.small-cascade-combo",
+  "relation": "variant-setting",
+  "why": "Treble shift = Off; the same amplifier as the other entries of this block. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "boss-gt#amp-orng-stack",
+  "block": "amp.thick-british-100",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "boss-gt#amp-bgnr-ub-metal",
+  "block": "amp.over-the-top-100",
+  "relation": "variant-setting",
+  "why": "Channel = High gain; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#amp-natural-bass",
+  "block": "amp.neutral-bass",
+  "relation": "is",
+  "why": "follows this entry, a design of its maker without a hardware original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#amp-x-drive-bass",
+  "block": "amp.clear-bass-drive",
+  "relation": "is",
+  "why": "follows this entry, a design of its maker without a hardware original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#amp-concert",
+  "block": "amp.stadium-300",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#amp-x-ultra",
+  "block": "amp.dense-mid-gain",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#amp-x-optima",
+  "block": "amp.mix-ready-gain",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#amp-x-titan",
+  "block": "amp.hard-edge-gain",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#amp-studio-bass",
+  "block": "amp.little-four-band",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#amp-silver-tube",
+  "block": "amp.silver-panel-100",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#amp-classic-blue",
+  "block": "amp.blue-line-360",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#amp-solid-stack",
+  "block": "amp.rock-solid-800",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#amp-fat-tube",
+  "block": "amp.valve-200",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "boss-gt#amp-dark-drv",
+  "block": "amp.dark-seven",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#x-amp-power-drive",
+  "block": "amp.straight-drive",
+  "relation": "is",
+  "why": "follows this entry, a design of its maker without a hardware original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#x-amp-extreme-lead",
+  "block": "amp.levelled-lead",
+  "relation": "is",
+  "why": "follows this entry, a design of its maker without a hardware original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#x-amp-pro-crunch",
+  "block": "amp.black-panel-pro",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#x-amp-vo-lead",
+  "block": "amp.top-boost-30",
+  "relation": "variant-setting",
+  "why": "Volume high; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#x-amp-bg-drive",
+  "block": "amp.small-cascade-combo",
+  "relation": "variant-setting",
+  "why": "Treble shift = On; the same amplifier as the other entries of this block. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "boss-gt#x-amp-ms1959-i-plus-ii",
+  "block": "amp.london-100",
+  "relation": "variant-setting",
+  "why": "Channel = Jumped; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#x-amp-r-fier-vintage",
+  "block": "amp.twin-rectifier-100",
+  "relation": "variant-setting",
+  "why": "Mode = Vintage; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#x-amp-t-amp-lead",
+  "block": "amp.three-in-one-lead",
+  "relation": "variant-setting",
+  "why": "Voice = Lead; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#x-amp-sldn",
+  "block": "amp.saturation-100",
+  "relation": "variant-setting",
+  "why": "Channel = Overdrive; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#x-amp-5150-drive",
+  "block": "amp.block-letter-120",
+  "relation": "variant-setting",
+  "why": "Channel = Lead; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#x-custom-amp-custom-preamp-jc-clean",
+  "block": "amp.build-your-own",
+  "relation": "variant-setting",
+  "why": "Base = Solid clean; one user-shaped preamp with a type selector. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#x-custom-amp-custom-preamp-tw-clean",
+  "block": "amp.build-your-own",
+  "relation": "variant-setting",
+  "why": "Base = Panel clean; one user-shaped preamp with a type selector. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#x-custom-amp-custom-preamp-crunch",
+  "block": "amp.build-your-own",
+  "relation": "variant-setting",
+  "why": "Base = Crunch; one user-shaped preamp with a type selector. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#x-custom-amp-custom-preamp-combo-drive",
+  "block": "amp.build-your-own",
+  "relation": "variant-setting",
+  "why": "Base = Combo drive; one user-shaped preamp with a type selector. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#x-custom-amp-custom-preamp-combo-lead",
+  "block": "amp.build-your-own",
+  "relation": "variant-setting",
+  "why": "Base = Combo lead; one user-shaped preamp with a type selector. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#x-custom-amp-custom-preamp-ms-higain",
+  "block": "amp.build-your-own",
+  "relation": "variant-setting",
+  "why": "Base = Stack high gain; one user-shaped preamp with a type selector. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#x-custom-amp-custom-preamp-modern-stack",
+  "block": "amp.build-your-own",
+  "relation": "variant-setting",
+  "why": "Base = Modern stack; one user-shaped preamp with a type selector. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-whowatt-100",
+  "block": "amp.high-headroom-100",
+  "relation": "variant-setting",
+  "why": "Channel = Brilliant; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-whowatt-100",
+  "block": "amp.high-headroom-100",
+  "relation": "variant-setting",
+  "why": "Channel = Brilliant and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-soup-pro",
+  "block": "amp.single-six-10",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-soup-pro",
+  "block": "amp.single-six-10",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-stone-age-185",
+  "block": "amp.charlie-18",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-stone-age-185",
+  "block": "amp.charlie-18",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-voltage-queen",
+  "block": "amp.pentode-tweed-15",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-voltage-queen",
+  "block": "amp.pentode-tweed-15",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#amp-tweed-blues-nrm",
+  "block": "amp.four-ten-tweed",
+  "relation": "variant-setting",
+  "why": "Channel = Normal; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-tweed-blues-nrm",
+  "block": "amp.four-ten-tweed",
+  "relation": "variant-setting",
+  "why": "Channel = Normal and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-tweed-blues-brt",
+  "block": "amp.four-ten-tweed",
+  "relation": "variant-setting",
+  "why": "Channel = Bright; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-tweed-blues-brt",
+  "block": "amp.four-ten-tweed",
+  "relation": "variant-setting",
+  "why": "Channel = Bright and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-fullerton-nrm",
+  "block": "amp.wide-tweed",
+  "relation": "variant-setting",
+  "why": "Channel = Normal; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-fullerton-nrm",
+  "block": "amp.wide-tweed",
+  "relation": "variant-setting",
+  "why": "Channel = Normal and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-fullerton-brt",
+  "block": "amp.wide-tweed",
+  "relation": "variant-setting",
+  "why": "Channel = Bright; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-fullerton-brt",
+  "block": "amp.wide-tweed",
+  "relation": "variant-setting",
+  "why": "Channel = Bright and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-fullerton-jump",
+  "block": "amp.wide-tweed",
+  "relation": "variant-setting",
+  "why": "Channel = Jumped; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-fullerton-jump",
+  "block": "amp.wide-tweed",
+  "relation": "variant-setting",
+  "why": "Channel = Jumped and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-grammaticolg-nrm",
+  "block": "amp.modern-tweed-15",
+  "relation": "variant-setting",
+  "why": "Channel = Normal; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-grammaticolg-nrm",
+  "block": "amp.modern-tweed-15",
+  "relation": "variant-setting",
+  "why": "Channel = Normal and Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-grammaticolg-brt",
+  "block": "amp.modern-tweed-15",
+  "relation": "variant-setting",
+  "why": "Channel = Bright; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-grammaticolg-brt",
+  "block": "amp.modern-tweed-15",
+  "relation": "variant-setting",
+  "why": "Channel = Bright and Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-grammaticolg-jump",
+  "block": "amp.modern-tweed-15",
+  "relation": "variant-setting",
+  "why": "Channel = Jumped; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-grammaticolg-jump",
+  "block": "amp.modern-tweed-15",
+  "relation": "variant-setting",
+  "why": "Channel = Jumped and Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-us-small-tweed",
+  "block": "amp.pocket-tweed",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-us-small-tweed",
+  "block": "amp.pocket-tweed",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-us-princess",
+  "block": "amp.black-panel-12",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-us-princess",
+  "block": "amp.black-panel-12",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-us-super-nrm",
+  "block": "amp.black-panel-40",
+  "relation": "variant-setting",
+  "why": "Channel = Normal; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-us-super-nrm",
+  "block": "amp.black-panel-40",
+  "relation": "variant-setting",
+  "why": "Channel = Normal and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-us-super-vib",
+  "block": "amp.black-panel-40",
+  "relation": "variant-setting",
+  "why": "Channel = Vibrato; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-us-super-vib",
+  "block": "amp.black-panel-40",
+  "relation": "variant-setting",
+  "why": "Channel = Vibrato and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-us-deluxe-nrm",
+  "block": "amp.black-panel-22",
+  "relation": "variant-setting",
+  "why": "Channel = Normal; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-us-deluxe-nrm",
+  "block": "amp.black-panel-22",
+  "relation": "variant-setting",
+  "why": "Channel = Normal and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-us-deluxe-vib",
+  "block": "amp.black-panel-22",
+  "relation": "variant-setting",
+  "why": "Channel = Vibrato; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-us-deluxe-vib",
+  "block": "amp.black-panel-22",
+  "relation": "variant-setting",
+  "why": "Channel = Vibrato and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-us-double-nrm",
+  "block": "amp.black-panel-85",
+  "relation": "variant-setting",
+  "why": "Channel = Normal; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-us-double-nrm",
+  "block": "amp.black-panel-85",
+  "relation": "variant-setting",
+  "why": "Channel = Normal and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-us-double-vib",
+  "block": "amp.black-panel-85",
+  "relation": "variant-setting",
+  "why": "Channel = Vibrato; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-us-double-vib",
+  "block": "amp.black-panel-85",
+  "relation": "variant-setting",
+  "why": "Channel = Vibrato and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-mail-order-twin",
+  "block": "amp.catalogue-60",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-mail-order-twin",
+  "block": "amp.catalogue-60",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-divided-duo",
+  "block": "amp.twin-voice-15",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-divided-duo",
+  "block": "amp.twin-voice-15",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-interstate-zed",
+  "block": "amp.pentode-sixty-six",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-interstate-zed",
+  "block": "amp.pentode-sixty-six",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-derailed-ingrid",
+  "block": "amp.touch-express",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-derailed-ingrid",
+  "block": "amp.touch-express",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-grammatico-gsg",
+  "block": "amp.smooth-lead-100",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-grammatico-gsg",
+  "block": "amp.smooth-lead-100",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#amp-jazz-rivet-120",
+  "block": "amp.transistor-chorus-120",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-jazz-rivet-120",
+  "block": "amp.transistor-chorus-120",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-essex-a15",
+  "block": "amp.pentode-15",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-essex-a15",
+  "block": "amp.pentode-15",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-essex-a30",
+  "block": "amp.top-boost-30",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-essex-a30",
+  "block": "amp.top-boost-30",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-a30-fawn-nrm",
+  "block": "amp.pentode-30",
+  "relation": "variant-setting",
+  "why": "Channel = Normal; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-a30-fawn-nrm",
+  "block": "amp.pentode-30",
+  "relation": "variant-setting",
+  "why": "Channel = Normal and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-a30-fawn-brt",
+  "block": "amp.pentode-30",
+  "relation": "variant-setting",
+  "why": "Channel = Bright; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-a30-fawn-brt",
+  "block": "amp.pentode-30",
+  "relation": "variant-setting",
+  "why": "Channel = Bright and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-matchstick-ch1",
+  "block": "amp.class-a-30",
+  "relation": "variant-setting",
+  "why": "Channel = One; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-matchstick-ch1",
+  "block": "amp.class-a-30",
+  "relation": "variant-setting",
+  "why": "Channel = One and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-matchstick-ch2",
+  "block": "amp.class-a-30",
+  "relation": "variant-setting",
+  "why": "Channel = Two; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-matchstick-ch2",
+  "block": "amp.class-a-30",
+  "relation": "variant-setting",
+  "why": "Channel = Two and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-matchstick-jump",
+  "block": "amp.class-a-30",
+  "relation": "variant-setting",
+  "why": "Channel = Jumped; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-matchstick-jump",
+  "block": "amp.class-a-30",
+  "relation": "variant-setting",
+  "why": "Channel = Jumped and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-mandarin-80",
+  "block": "amp.pictorial-80",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-mandarin-80",
+  "block": "amp.pictorial-80",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-mandarin-rocker",
+  "block": "amp.thick-british-100",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-mandarin-rocker",
+  "block": "amp.thick-british-100",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#amp-moo-n-nrm",
+  "block": "amp.monolith-150",
+  "relation": "variant-setting",
+  "why": "Channel = Normal; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-moo-n-nrm",
+  "block": "amp.monolith-150",
+  "relation": "variant-setting",
+  "why": "Channel = Normal and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-moo-n-brt",
+  "block": "amp.monolith-150",
+  "relation": "variant-setting",
+  "why": "Channel = Brite; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-moo-n-brt",
+  "block": "amp.monolith-150",
+  "relation": "variant-setting",
+  "why": "Channel = Brite and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-moo-n-jump",
+  "block": "amp.monolith-150",
+  "relation": "variant-setting",
+  "why": "Channel = Jumped; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-moo-n-jump",
+  "block": "amp.monolith-150",
+  "relation": "variant-setting",
+  "why": "Channel = Jumped and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-brit-j45-nrm",
+  "block": "amp.london-45",
+  "relation": "variant-setting",
+  "why": "Channel = Normal; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-brit-j45-nrm",
+  "block": "amp.london-45",
+  "relation": "variant-setting",
+  "why": "Channel = Normal and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-brit-j45-brt",
+  "block": "amp.london-45",
+  "relation": "variant-setting",
+  "why": "Channel = Bright; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-brit-j45-brt",
+  "block": "amp.london-45",
+  "relation": "variant-setting",
+  "why": "Channel = Bright and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-brit-trem-nrm",
+  "block": "amp.london-50-early",
+  "relation": "variant-setting",
+  "why": "Channel = Normal; the same amplifier as the other entries of this block. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-brit-trem-nrm",
+  "block": "amp.london-50-early",
+  "relation": "variant-setting",
+  "why": "Channel = Normal and Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#amp-brit-trem-brt",
+  "block": "amp.london-50-early",
+  "relation": "variant-setting",
+  "why": "Channel = Bright; the same amplifier as the other entries of this block. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-brit-trem-brt",
+  "block": "amp.london-50-early",
+  "relation": "variant-setting",
+  "why": "Channel = Bright and Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#amp-brit-trem-jump",
+  "block": "amp.london-50-early",
+  "relation": "variant-setting",
+  "why": "Channel = Jumped; the same amplifier as the other entries of this block. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-brit-trem-jump",
+  "block": "amp.london-50-early",
+  "relation": "variant-setting",
+  "why": "Channel = Jumped and Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#amp-brit-plexi-nrm",
+  "block": "amp.london-100",
+  "relation": "variant-setting",
+  "why": "Channel = Normal; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-brit-plexi-nrm",
+  "block": "amp.london-100",
+  "relation": "variant-setting",
+  "why": "Channel = Normal and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-brit-plexi-brt",
+  "block": "amp.london-100",
+  "relation": "variant-setting",
+  "why": "Channel = Bright; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-brit-plexi-brt",
+  "block": "amp.london-100",
+  "relation": "variant-setting",
+  "why": "Channel = Bright and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-brit-plexi-jump",
+  "block": "amp.london-100",
+  "relation": "variant-setting",
+  "why": "Channel = Jumped; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-brit-plexi-jump",
+  "block": "amp.london-100",
+  "relation": "variant-setting",
+  "why": "Channel = Jumped and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-brit-p75-nrm",
+  "block": "amp.plate-75",
+  "relation": "variant-setting",
+  "why": "Channel = Normal; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-brit-p75-nrm",
+  "block": "amp.plate-75",
+  "relation": "variant-setting",
+  "why": "Channel = Normal and Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-brit-p75-brt",
+  "block": "amp.plate-75",
+  "relation": "variant-setting",
+  "why": "Channel = Bright; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-brit-p75-brt",
+  "block": "amp.plate-75",
+  "relation": "variant-setting",
+  "why": "Channel = Bright and Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-brit-2203",
+  "block": "amp.master-lead-100",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-brit-2203",
+  "block": "amp.master-lead-100",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-brit-2204",
+  "block": "amp.master-lead-50",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-brit-2204",
+  "block": "amp.master-lead-50",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-placater-clean",
+  "block": "amp.hot-british-100",
+  "relation": "variant-setting",
+  "why": "Channel = Clean; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-placater-clean",
+  "block": "amp.hot-british-100",
+  "relation": "variant-setting",
+  "why": "Channel = Clean and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-placater-dirty",
+  "block": "amp.hot-british-100",
+  "relation": "variant-setting",
+  "why": "Channel = BE or HBE; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-placater-dirty",
+  "block": "amp.hot-british-100",
+  "relation": "variant-setting",
+  "why": "Channel = BE or HBE and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-cartographer",
+  "block": "amp.map-maker",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-cartographer",
+  "block": "amp.map-maker",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-german-xtra-blue",
+  "block": "amp.rapture-blue",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-german-xtra-blue",
+  "block": "amp.rapture-blue",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-german-xtra-red",
+  "block": "amp.rapture-red",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-german-xtra-red",
+  "block": "amp.rapture-red",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-german-mahadeva",
+  "block": "amp.destroyer-80",
+  "relation": "variant-setting",
+  "why": "Channel = Lead or Clean; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-german-mahadeva",
+  "block": "amp.destroyer-80",
+  "relation": "variant-setting",
+  "why": "Channel = Lead or Clean and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-german-ubersonic",
+  "block": "amp.over-the-top-100",
+  "relation": "variant-setting",
+  "why": "Channel = High gain; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-german-ubersonic",
+  "block": "amp.over-the-top-100",
+  "relation": "variant-setting",
+  "why": "Channel = High gain and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-cali-texas-ch1",
+  "block": "amp.wide-open-100",
+  "relation": "variant-setting",
+  "why": "Channel = One; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-cali-texas-ch1",
+  "block": "amp.wide-open-100",
+  "relation": "variant-setting",
+  "why": "Channel = One and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-cali-texas-ch2",
+  "block": "amp.wide-open-100",
+  "relation": "variant-setting",
+  "why": "Channel = Two drive; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-cali-texas-ch2",
+  "block": "amp.wide-open-100",
+  "relation": "variant-setting",
+  "why": "Channel = Two drive and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-cali-iv-rhythm-1",
+  "block": "amp.cascade-four",
+  "relation": "variant-setting",
+  "why": "Channel = Rhythm 1; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-cali-iv-rhythm-1",
+  "block": "amp.cascade-four",
+  "relation": "variant-setting",
+  "why": "Channel = Rhythm 1 and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-cali-iv-rhythm-2",
+  "block": "amp.cascade-four",
+  "relation": "variant-setting",
+  "why": "Channel = Rhythm 2; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-cali-iv-rhythm-2",
+  "block": "amp.cascade-four",
+  "relation": "variant-setting",
+  "why": "Channel = Rhythm 2 and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-cali-iv-lead",
+  "block": "amp.cascade-four",
+  "relation": "variant-setting",
+  "why": "Channel = Lead; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-cali-iv-lead",
+  "block": "amp.cascade-four",
+  "relation": "variant-setting",
+  "why": "Channel = Lead and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-cali-rectifire",
+  "block": "amp.twin-rectifier-100",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-cali-rectifire",
+  "block": "amp.twin-rectifier-100",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-archetype-clean",
+  "block": "amp.full-low-100",
+  "relation": "variant-setting",
+  "why": "Channel = Clean; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-archetype-clean",
+  "block": "amp.full-low-100",
+  "relation": "variant-setting",
+  "why": "Channel = Clean and Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-archetype-lead",
+  "block": "amp.full-low-100",
+  "relation": "variant-setting",
+  "why": "Channel = Lead; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-archetype-lead",
+  "block": "amp.full-low-100",
+  "relation": "variant-setting",
+  "why": "Channel = Lead and Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-angl-meteor",
+  "block": "amp.tight-german-100",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-angl-meteor",
+  "block": "amp.tight-german-100",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#amp-solo-lead-clean",
+  "block": "amp.saturation-100",
+  "relation": "variant-setting",
+  "why": "Channel = Clean; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-solo-lead-clean",
+  "block": "amp.saturation-100",
+  "relation": "variant-setting",
+  "why": "Channel = Clean and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-solo-lead-crunch",
+  "block": "amp.saturation-100",
+  "relation": "variant-setting",
+  "why": "Channel = Crunch; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-solo-lead-crunch",
+  "block": "amp.saturation-100",
+  "relation": "variant-setting",
+  "why": "Channel = Crunch and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-solo-lead-od",
+  "block": "amp.saturation-100",
+  "relation": "variant-setting",
+  "why": "Channel = Overdrive; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-solo-lead-od",
+  "block": "amp.saturation-100",
+  "relation": "variant-setting",
+  "why": "Channel = Overdrive and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-ev-panama-blue",
+  "block": "amp.striped-100",
+  "relation": "variant-setting",
+  "why": "Channel = Blue; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-ev-panama-blue",
+  "block": "amp.striped-100",
+  "relation": "variant-setting",
+  "why": "Channel = Blue and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-ev-panama-red",
+  "block": "amp.striped-100",
+  "relation": "variant-setting",
+  "why": "Channel = Red; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-ev-panama-red",
+  "block": "amp.striped-100",
+  "relation": "variant-setting",
+  "why": "Channel = Red and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-pv-panama",
+  "block": "amp.block-letter-120",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-pv-panama",
+  "block": "amp.block-letter-120",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-pv-vitriol-clean",
+  "block": "amp.block-letter-modern",
+  "relation": "variant-setting",
+  "why": "Channel = Clean; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-pv-vitriol-clean",
+  "block": "amp.block-letter-modern",
+  "relation": "variant-setting",
+  "why": "Channel = Clean and Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-pv-vitriolcrunch",
+  "block": "amp.block-letter-modern",
+  "relation": "variant-setting",
+  "why": "Channel = Crunch; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-pv-vitriolcrunch",
+  "block": "amp.block-letter-modern",
+  "relation": "variant-setting",
+  "why": "Channel = Crunch and Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-pv-vitriol-lead",
+  "block": "amp.block-letter-modern",
+  "relation": "variant-setting",
+  "why": "Channel = Lead; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-pv-vitriol-lead",
+  "block": "amp.block-letter-modern",
+  "relation": "variant-setting",
+  "why": "Channel = Lead and Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-revv-gen-purple",
+  "block": "amp.aggression-120",
+  "relation": "variant-setting",
+  "why": "Channel = Purple; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-revv-gen-purple",
+  "block": "amp.aggression-120",
+  "relation": "variant-setting",
+  "why": "Channel = Purple and Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-revv-gen-red",
+  "block": "amp.aggression-120",
+  "relation": "variant-setting",
+  "why": "Channel = Red; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-revv-gen-red",
+  "block": "amp.aggression-120",
+  "relation": "variant-setting",
+  "why": "Channel = Red and Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-das-benzin-mega",
+  "block": "amp.four-voice-100",
+  "relation": "variant-setting",
+  "why": "Channel = Mega; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-das-benzin-mega",
+  "block": "amp.four-voice-100",
+  "relation": "variant-setting",
+  "why": "Channel = Mega and Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-das-benzin-lead",
+  "block": "amp.four-voice-100",
+  "relation": "variant-setting",
+  "why": "Channel = Lead; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-das-benzin-lead",
+  "block": "amp.four-voice-100",
+  "relation": "variant-setting",
+  "why": "Channel = Lead and Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-line-6-clarity",
+  "block": "amp.glass-clean",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-line-6-clarity",
+  "block": "amp.glass-clean",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-line-6-aristocrat",
+  "block": "amp.velvet-low-gain",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-line-6-aristocrat",
+  "block": "amp.velvet-low-gain",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-line-6-carillon",
+  "block": "amp.chime-open",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-line-6-carillon",
+  "block": "amp.chime-open",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-line-6-voltage",
+  "block": "amp.live-crunch",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-line-6-voltage",
+  "block": "amp.live-crunch",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-line-6-kinetic",
+  "block": "amp.fast-attack",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-line-6-kinetic",
+  "block": "amp.fast-attack",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-line-6-oblivion",
+  "block": "amp.deep-saturation",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-line-6-oblivion",
+  "block": "amp.deep-saturation",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-line-6-ventoux",
+  "block": "amp.high-pass-tweed",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-line-6-ventoux",
+  "block": "amp.high-pass-tweed",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-line-6-elmsley",
+  "block": "amp.open-loop-30",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-line-6-elmsley",
+  "block": "amp.open-loop-30",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-line-6-elektrik",
+  "block": "amp.power-grid",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-line-6-elektrik",
+  "block": "amp.power-grid",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-line-6-doom",
+  "block": "amp.slow-burn",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-line-6-doom",
+  "block": "amp.slow-burn",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-line-6-epic",
+  "block": "amp.long-note",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-line-6-epic",
+  "block": "amp.long-note",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-line-6-2204-mod",
+  "block": "amp.modded-fifty",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-line-6-2204-mod",
+  "block": "amp.modded-fifty",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-line-6-fatality",
+  "block": "amp.hard-stop",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-line-6-fatality",
+  "block": "amp.hard-stop",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-line-6-litigator",
+  "block": "amp.smooth-talker",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-line-6-litigator",
+  "block": "amp.smooth-talker",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-line-6-badonk",
+  "block": "amp.heavy-bottom",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-line-6-badonk",
+  "block": "amp.heavy-bottom",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-studio-tube-pre",
+  "block": "amp.tube-mic-channel",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-grammatico-lg",
+  "block": "amp.modern-tweed-15",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-us-super-black",
+  "block": "amp.black-panel-40",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-prosecutor",
+  "block": "amp.smooth-talker-open",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-essex-tb30cc",
+  "block": "amp.top-boost-modern",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-brit-jujube",
+  "block": "amp.anniversary-lead",
+  "relation": "is",
+  "why": "modelled on this original; the reissue follows the 1987 circuit of the drawing. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-who-watt-103",
+  "block": "amp.high-headroom-100",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-us-tweedman",
+  "block": "amp.four-ten-tweed",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-us-5w-tweed",
+  "block": "amp.pocket-tweed",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-us-princess-76",
+  "block": "amp.black-panel-12",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-us-luxe-black",
+  "block": "amp.black-panel-22",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-us-double-black",
+  "block": "amp.black-panel-85",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-matchstick-30",
+  "block": "amp.class-a-30",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-mandarin-rock-30",
+  "block": "amp.thick-british-100",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-brit-plexi",
+  "block": "amp.london-100",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-brit-sl100",
+  "block": "amp.london-100",
+  "relation": "variant-setting",
+  "why": "Build year = 1967 or 1970; the same amplifier as the other entries of this block; the 1968 and 1971 examples have no drawing of their own; 1968 uses the 1967 and 1971 the 1970 values. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-cali-2cplus",
+  "block": "amp.cascade-two",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-brit-2203mv",
+  "block": "amp.master-lead-100",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-german-xtra-blue",
+  "block": "amp.rapture-blue",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-german-xtra-red",
+  "block": "amp.rapture-red",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-solid-100",
+  "block": "amp.saturation-100",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-ev-panama-blue",
+  "block": "amp.striped-100",
+  "relation": "variant-setting",
+  "why": "Channel = Blue; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-ev-panama-red",
+  "block": "amp.striped-100",
+  "relation": "variant-setting",
+  "why": "Channel = Red; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-revv-120-purple",
+  "block": "amp.aggression-120",
+  "relation": "variant-setting",
+  "why": "Channel = Purple; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-revv-120-red",
+  "block": "amp.aggression-120",
+  "relation": "variant-setting",
+  "why": "Channel = Red; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-omega-granophyre",
+  "block": "amp.granite-feedback",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "anagram#harmonic-booster",
+  "block": "amp.lift-and-shape",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "anagram#leo-bass",
+  "block": "amp.silver-panel-100",
+  "relation": "variant-setting",
+  "why": "Channel = Normal; the same amplifier as the other entries of this block; the source does not name the model; this is the one with exactly these controls: volume, three bands and master. Circuit: netlist of the original."
+ },
+ {
+  "key": "anagram#jim-bass",
+  "block": "amp.british-bass-master",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "anagram#gentle",
+  "block": "amp.valve-di",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "anagram#70s-peggy",
+  "block": "amp.stadium-300",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "anagram#peggy-fliptop",
+  "block": "amp.flip-top-30",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "anagram#peggy-classic",
+  "block": "amp.stadium-classic",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "anagram#super-california",
+  "block": "amp.panel-bass-300",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "anagram#kallinen-kruukkeri",
+  "block": "amp.rack-rigid",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "anagram#tiny-lark-iii",
+  "block": "amp.little-four-band",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "anagram#swirl-900",
+  "block": "amp.studio-hybrid-900",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "anagram#swe-tc650",
+  "block": "amp.definition-650",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "anagram#modern-isobrick-750",
+  "block": "amp.brick-tube-750",
+  "relation": "variant-setting",
+  "why": "Channel = Clean; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "anagram#modern-isobrick-750-od",
+  "block": "amp.brick-tube-750",
+  "relation": "variant-setting",
+  "why": "Channel = Overdrive; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "anagram#fruity-hb-500",
+  "block": "amp.small-terror-500",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "anagram#hi-five-103",
+  "block": "amp.high-headroom-100",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block; same head as the guitar entry, listed as voiced for bass. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gx#bass-amp-natural",
+  "block": "amp.neutral-bass",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gx#bass-amp-x-drive",
+  "block": "amp.clear-bass-drive",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gx#bass-amp-concert",
+  "block": "amp.stadium-300",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gx#bass-amp-studio",
+  "block": "amp.little-four-band",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gx#bass-amp-silver-tube",
+  "block": "amp.silver-panel-100",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gx#bass-amp-classic-blue",
+  "block": "amp.blue-line-360",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gx#bass-amp-solid-stack",
+  "block": "amp.rock-solid-800",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gx#bass-amp-fat-tube",
+  "block": "amp.valve-200",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "boss-gx#bass-amp-dark-drv",
+  "block": "amp.dark-seven",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gx#gx1b-amp-acoustic",
+  "block": "amp.upright-bass",
+  "relation": "is",
+  "why": "follows this entry, a design of its maker without a hardware original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gx#gx1b-amp-supr-flat",
+  "block": "amp.flat-bass",
+  "relation": "is",
+  "why": "follows this entry, a design of its maker without a hardware original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gx#gx1b-amp-fliptop",
+  "block": "amp.flip-top-30",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gx#gx1b-amp-sw-tour",
+  "block": "amp.studio-hybrid-400",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#x-bass-amp-super-flat",
+  "block": "amp.flat-bass",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#x-bass-amp-flip-top",
+  "block": "amp.flip-top-30",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#x-bass-amp-session",
+  "block": "amp.studio-hybrid-400",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "boss-gt#x-bass-amp-ac-bass",
+  "block": "amp.upright-bass",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block; the maker gives the acoustic preamp of a sister unit the same purpose. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#x-bass-amp-dark-drv-cab",
+  "block": "amp.dark-seven",
+  "relation": "variant-setting",
+  "why": "Speaker voicing = On; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#x-bass-amp-gtr-clean",
+  "block": "amp.bass-guitar-clean",
+  "relation": "is",
+  "why": "follows this entry, a design of its maker without a hardware original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#x-bass-amp-gtr-crnch",
+  "block": "amp.bass-guitar-crunch",
+  "relation": "is",
+  "why": "follows this entry, a design of its maker without a hardware original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#x-bass-amp-gtr-drive",
+  "block": "amp.bass-guitar-drive",
+  "relation": "is",
+  "why": "follows this entry, a design of its maker without a hardware original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "boss-gt#x-bass-amp-gtr-metal",
+  "block": "amp.bass-guitar-metal",
+  "relation": "is",
+  "why": "follows this entry, a design of its maker without a hardware original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-ampeg-b-15nf",
+  "block": "amp.flip-top-30",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-ampeg-b-15nf",
+  "block": "amp.flip-top-30",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-ampeg-svt-nrm",
+  "block": "amp.stadium-300",
+  "relation": "variant-setting",
+  "why": "Input = Normal; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-ampeg-svt-nrm",
+  "block": "amp.stadium-300",
+  "relation": "variant-setting",
+  "why": "Input = Normal and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-ampeg-svt-brt",
+  "block": "amp.stadium-300",
+  "relation": "variant-setting",
+  "why": "Input = Bright; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-ampeg-svt-brt",
+  "block": "amp.stadium-300",
+  "relation": "variant-setting",
+  "why": "Input = Bright and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-ampeg-svt-4-pro",
+  "block": "amp.touring-1200",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-ampeg-svt-4-pro",
+  "block": "amp.touring-1200",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-us-dripman-nrm",
+  "block": "amp.silver-panel-bass",
+  "relation": "variant-setting",
+  "why": "Channel = Normal; the same amplifier as the other entries of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-us-dripman-nrm",
+  "block": "amp.silver-panel-bass",
+  "relation": "variant-setting",
+  "why": "Channel = Normal and Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-woody-blue",
+  "block": "amp.blue-line-360",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-woody-blue",
+  "block": "amp.blue-line-360",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-agua-sledge",
+  "block": "amp.gain-hammer",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-agua-sledge",
+  "block": "amp.gain-hammer",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-agua-51",
+  "block": "amp.fet-tower-750",
+  "relation": "is",
+  "why": "modelled on this original; the model lists print DB51, the release notes DB751. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-agua-51",
+  "block": "amp.fet-tower-750",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section; the model lists print DB51, the release notes DB751. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-mandarin-200",
+  "block": "amp.valve-200",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-mandarin-200",
+  "block": "amp.valve-200",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#amp-cali-bass",
+  "block": "amp.carbine-900",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-cali-bass",
+  "block": "amp.carbine-900",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-cali-400-ch1",
+  "block": "amp.twelve-pack-bass",
+  "relation": "variant-setting",
+  "why": "Input = One; the same amplifier as the other entries of this block. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-cali-400-ch1",
+  "block": "amp.twelve-pack-bass",
+  "relation": "variant-setting",
+  "why": "Input = One and Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#amp-cali-400-ch2",
+  "block": "amp.twelve-pack-bass",
+  "relation": "variant-setting",
+  "why": "Input = Two; the same amplifier as the other entries of this block. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-cali-400-ch2",
+  "block": "amp.twelve-pack-bass",
+  "relation": "variant-setting",
+  "why": "Input = Two and Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#amp-g-cougar-800",
+  "block": "amp.rock-solid-800",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-g-cougar-800",
+  "block": "amp.rock-solid-800",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#amp-del-sol-300",
+  "block": "amp.graphic-300",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-del-sol-300",
+  "block": "amp.graphic-300",
+  "relation": "variant-setting",
+  "why": "Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-busy-one-ch1",
+  "block": "amp.two-channel-rack",
+  "relation": "variant-setting",
+  "why": "Channel = One; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-busy-one-ch1",
+  "block": "amp.two-channel-rack",
+  "relation": "variant-setting",
+  "why": "Channel = One and Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-busy-one-ch2",
+  "block": "amp.two-channel-rack",
+  "relation": "variant-setting",
+  "why": "Channel = Two; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-busy-one-ch2",
+  "block": "amp.two-channel-rack",
+  "relation": "variant-setting",
+  "why": "Channel = Two and Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#amp-busy-one-jump",
+  "block": "amp.two-channel-rack",
+  "relation": "variant-setting",
+  "why": "Channel = Jumped; the same amplifier as the other entries of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#preamp-busy-one-jump",
+  "block": "amp.two-channel-rack",
+  "relation": "variant-setting",
+  "why": "Channel = Jumped and Power Amp = Off: the preamp of the same amplifier without its power section. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-ampeg-svt-50th",
+  "block": "amp.stadium-anniversary",
+  "relation": "is",
+  "why": "modelled on this original. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-ampeg-b15nf-66",
+  "block": "amp.flip-top-30",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block; 1966 example; the drawing is dated 1968. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-us-drip-bass",
+  "block": "amp.silver-panel-bass",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Circuit: netlist of the original."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-agua-751",
+  "block": "amp.fet-tower-750",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: own design from the published controls and description."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-mandarin-plus-200",
+  "block": "amp.valve-200",
+  "relation": "same-circuit",
+  "why": "the same original as an earlier entry of this block. Behavioural: values of a related model, own choices where none are public."
+ },
+ {
+  "key": "hx-amps-cabs#agoura-brit-megabass",
+  "block": "amp.london-bass-100",
+  "relation": "is",
+  "why": "modelled on this original. Circuit: netlist of the original."
+ }
+]

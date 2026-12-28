@@ -1,0 +1,2 @@
+// The icon of the app on Windows, with a drawing of its own for each small size. The window loads it by this name.
+APPICON ICON "wirefx.ico"

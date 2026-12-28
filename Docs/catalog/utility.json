@@ -1,0 +1,380 @@
+[
+ {
+  "key": "anagram#neural-amp-loader",
+  "block": "engine:setResource",
+  "relation": "engine",
+  "why": "setResource gives the model file to the capture block, file.capture, which has Input, Output, three tone bands and Size. The original's four bands with movable middles, before or after the model, are a separate EQ block."
+ },
+ {
+  "key": "anagram#neural-pedal-loader",
+  "block": "engine:setResource",
+  "relation": "engine",
+  "why": "setResource gives the model file to file.capture, which has Input, Output and Size; Blend is setMix."
+ },
+ {
+  "key": "anagram#neural-loader",
+  "block": "engine:setResource",
+  "relation": "engine",
+  "why": "setResource gives the model file to file.capture, which has Input, Output and Size."
+ },
+ {
+  "key": "anagram#tone-3000",
+  "block": "engine:setResource",
+  "relation": "engine",
+  "why": "setResource gives a downloaded capture to file.capture; Blend is setMix. The online library is not offered, and the six-band EQ is a separate block."
+ },
+ {
+  "key": "anagram#gain",
+  "block": "utility.gain",
+  "relation": "is",
+  "why": "Same range from -40.1 to +20 dB and the polarity switch. That the lowest position is silent is our reading of the odd end point."
+ },
+ {
+  "key": "anagram#volume-pedal",
+  "block": "utility.volume",
+  "relation": "variant-setting",
+  "why": "One volume control for a pedal: Heel 0, Toe 100, position = volume x 10. The original's taper is not published; Normal is used."
+ },
+ {
+  "key": "anagram#output",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "A tap is a link to a free row whose RowSink is main or send. There are two destinations, not three: no headphone output, and rows on main always pass the global EQ."
+ },
+ {
+  "key": "anagram#split",
+  "block": "engine:setLink",
+  "relation": "engine",
+  "why": "A link per target row with gainDb, or Band::low and Band::high with crossoverHz."
+ },
+ {
+  "key": "anagram#merge",
+  "block": "engine:setLink",
+  "relation": "engine",
+  "why": "A link back into the row; Blend and Level become the gains of the two signals."
+ },
+ {
+  "key": "anagram#send",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "RowSink::send with outputDb as the send level; mid-chain through a link into a free row, while the own row carries on."
+ },
+ {
+  "key": "anagram#return",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "RowSource::returnStereo with inputDb, joined by a link whose gain, and invert flag for the polarity, are set."
+ },
+ {
+  "key": "anagram#fx-loop",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "A row with RowSink::send and one with RowSource::returnStereo. They are two settings, not one block with a common bypass."
+ },
+ {
+  "key": "anagram#looper",
+  "block": "engine:looper",
+  "relation": "engine",
+  "why": "Looper runs outside the rig, before or after the grid (Looper::Settings::position), with levelDb, undo and redo. Four tracks of up to six minutes and files saved by hand take the place of the 126 slots."
+ },
+ {
+  "key": "anagram#tuner",
+  "block": "engine:setTunerActive",
+  "relation": "engine",
+  "why": "GlobalSettings::tunerReferenceHz and tunerMutes; the reading comes from tuner()."
+ },
+ {
+  "key": "anagram#global-tempo",
+  "block": "engine:setTempo",
+  "relation": "engine",
+  "why": "Also tapTempo. No limits are stated in the header."
+ },
+ {
+  "key": "anagram#mixer",
+  "block": "engine:setGlobals",
+  "relation": "engine",
+  "why": "outputGainDb is the master. Levels per output, following the master, mute and linking are not offered."
+ },
+ {
+  "key": "anagram#global-eq",
+  "block": "engine:setGlobals",
+  "relation": "engine",
+  "why": "GlobalSettings::mainEq at the very end. It has five bands, the original six."
+ },
+ {
+  "key": "anagram#input-gain",
+  "block": "engine:setGlobals",
+  "relation": "engine",
+  "why": "GlobalSettings::inputGainDb. The six named instrument slots are not offered."
+ },
+ {
+  "key": "boss-gx#foot-volume",
+  "block": "utility.volume",
+  "relation": "is",
+  "why": "Position, minimum, maximum and the four curves of the printed graph."
+ },
+ {
+  "key": "boss-gx#divider",
+  "block": "engine:setLink",
+  "relation": "engine",
+  "why": "Two links; LPF and HPF are Band::low and Band::high with crossoverHz. Splitting by picking strength needs utility.touch-split in each branch. SINGLE/DUAL switching is not offered."
+ },
+ {
+  "key": "boss-gx#mixer",
+  "block": "engine:setLink",
+  "relation": "engine",
+  "why": "Levels are link gains, PAN L/R is link pan -1 and +1. SPREAD needs utility.align in row B."
+ },
+ {
+  "key": "boss-gx#send-return",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "Row sources and sinks; INVERT is Link::invert. ADJUST needs utility.align."
+ },
+ {
+  "key": "boss-gx#phrase-loop",
+  "block": "engine:looper",
+  "relation": "engine",
+  "why": "Looper::Action::main records, plays and overdubs with one switch; stop and clear are actions of their own. It sits in front of or behind the grid, not between two blocks."
+ },
+ {
+  "key": "boss-gx#master",
+  "block": "engine:setTempo",
+  "relation": "engine",
+  "why": "BPM is stored per rig. MEMORY LEVEL is RowState::outputDb, CARRYOVER is GlobalSettings::spillover for all rigs together. KEY, INPUT SETTING, AMP CTL and TEMPO HOLD are not offered."
+ },
+ {
+  "key": "boss-gt#util-foot-volume",
+  "block": "utility.volume",
+  "relation": "same-circuit",
+  "why": "The same BOSS function: identical parameters, ranges and curve names as in the GX series."
+ },
+ {
+  "key": "boss-gt#routing-divider",
+  "block": "engine:setLink",
+  "relation": "engine",
+  "why": "As the GX divider: links with bands; the dynamic split needs utility.touch-split. The STEREO/SELECTOR routing of the first divider is not offered."
+ },
+ {
+  "key": "boss-gt#routing-mixer",
+  "block": "engine:setLink",
+  "relation": "engine",
+  "why": "As the GX mixer: gains and pans of links; SPREAD needs utility.align."
+ },
+ {
+  "key": "boss-gt#routing-send-return",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "One stereo pair instead of two loops. ADJUST needs utility.align."
+ },
+ {
+  "key": "boss-gt#util-looper",
+  "block": "engine:looper",
+  "relation": "engine",
+  "why": "The same Looper: overdubAfterRecord sets what follows a recording. It sits in front of or behind the grid, not between two blocks."
+ },
+ {
+  "key": "boss-gt#util-global-eq",
+  "block": "engine:setGlobals",
+  "relation": "engine",
+  "why": "GlobalSettings::mainEq. Low cut, high cut and separate left and right settings are not offered."
+ },
+ {
+  "key": "boss-gt#x-accel-laser-beam",
+  "block": "utility.laser",
+  "relation": "is",
+  "why": "Rate, Depth, Rise Time and Fall Time under a held pedal. The sound is an interpretation, as nothing more is published."
+ },
+ {
+  "key": "boss-gt#x-me90-pedal-voice",
+  "block": "utility.pedal-voice",
+  "relation": "is",
+  "why": "Vowel sound moved by the expression pedal alone."
+ },
+ {
+  "key": "boss-gt#x-me90-pedal-freeze",
+  "block": "utility.freeze",
+  "relation": "is",
+  "why": "Holds the present sound as soon as the pedal is pressed."
+ },
+ {
+  "key": "boss-gt#x-bass-blend",
+  "block": "engine:setLink",
+  "relation": "engine",
+  "why": "The untreated input gets its own row, which a link joins to the main row at the end; the engine delays it to match. Link gains cannot be bound, so a utility.gain in that row takes the pedal."
+ },
+ {
+  "key": "boss-gt#x-master-eq",
+  "block": "utility.exit-eq",
+  "relation": "is",
+  "why": "Three bands per patch with the published ranges. The engine's EQ is global and cannot differ from rig to rig."
+ },
+ {
+  "key": "boss-gt#util-master",
+  "block": "engine:setTempo",
+  "relation": "engine",
+  "why": "As the GX MASTER: BPM per rig, PATCH LEVEL is RowState::outputDb, CARRYOVER is GlobalSettings::spillover for all rigs. KEY, BASS MODE, INPUT SETTING and AMP CTL are not offered."
+ },
+ {
+  "key": "hx-effects#send-return-send-1",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "RowSink::send with outputDb; a mono send is the left half of the pair, chosen with RowState::pan."
+ },
+ {
+  "key": "hx-effects#send-return-send-2",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "RowSink::send with outputDb; a mono send is the right half of the pair, chosen with RowState::pan."
+ },
+ {
+  "key": "hx-effects#send-return-send-3",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "RowSink::send with outputDb. The engine has a single send pair, so the second pair does not exist as a separate output."
+ },
+ {
+  "key": "hx-effects#send-return-send-4",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "RowSink::send with outputDb. The engine has a single send pair, so the second pair does not exist as a separate output."
+ },
+ {
+  "key": "hx-effects#send-return-send-1-2",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "RowSink::send with outputDb is this stereo pair; Dry Thru is the gain of the own row."
+ },
+ {
+  "key": "hx-effects#send-return-send-3-4",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "RowSink::send with outputDb. The engine has a single send pair, so the second pair does not exist as a separate output."
+ },
+ {
+  "key": "hx-effects#send-return-return-1",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "RowSource::returnStereo with inputDb. There is no source for the left half alone; both sides arrive together."
+ },
+ {
+  "key": "hx-effects#send-return-return-2",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "RowSource::returnStereo with inputDb. There is no source for the right half alone; both sides arrive together."
+ },
+ {
+  "key": "hx-effects#send-return-return-3",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "RowSource::returnStereo with inputDb. The engine has a single return pair, so the second pair does not exist as a separate input."
+ },
+ {
+  "key": "hx-effects#send-return-return-4",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "RowSource::returnStereo with inputDb. The engine has a single return pair, so the second pair does not exist as a separate input."
+ },
+ {
+  "key": "hx-effects#send-return-return-1-2",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "RowSource::returnStereo with inputDb is this stereo pair; Mix is made with link gains."
+ },
+ {
+  "key": "hx-effects#send-return-return-3-4",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "RowSource::returnStereo with inputDb. The engine has a single return pair, so the second pair does not exist as a separate input."
+ },
+ {
+  "key": "hx-effects#send-return-fx-loop-1",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "RowSink::send and RowSource::returnStereo together; a mono loop shares the one stereo pair. Trails is not offered."
+ },
+ {
+  "key": "hx-effects#send-return-fx-loop-2",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "RowSink::send and RowSource::returnStereo together; a mono loop shares the one stereo pair. Trails is not offered."
+ },
+ {
+  "key": "hx-effects#send-return-fx-loop-3",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "RowSink::send and RowSource::returnStereo together. The engine has one pair only, so loops 3 and 4 do not exist separately."
+ },
+ {
+  "key": "hx-effects#send-return-fx-loop-4",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "RowSink::send and RowSource::returnStereo together. The engine has one pair only, so loops 3 and 4 do not exist separately."
+ },
+ {
+  "key": "hx-effects#send-return-fx-loop-1-2",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "RowSink::send and RowSource::returnStereo together; Mix is made with link gains. Trails is not offered."
+ },
+ {
+  "key": "hx-effects#send-return-fx-loop-3-4",
+  "block": "engine:setRow",
+  "relation": "engine",
+  "why": "RowSink::send and RowSource::returnStereo together. The engine has one pair only, so loops 3 and 4 do not exist separately."
+ },
+ {
+  "key": "hx-effects#looper-6-switch-looper",
+  "block": "engine:looper",
+  "relation": "engine",
+  "why": "Record, overdub, play, stop, undo, redo, one-shot, reverse and half speed are actions of Looper, each bound to a switch with Binding::Target::looper. It has no Low Cut and High Cut."
+ },
+ {
+  "key": "hx-effects#looper-1-switch-looper",
+  "block": "engine:looper",
+  "relation": "engine",
+  "why": "Looper::Action::main on one switch through Binding::Target::looper. Hold and double press are not told apart, so stop and undo need switches of their own; no Low Cut and High Cut."
+ },
+ {
+  "key": "hx-effects#looper-shuffling-looper",
+  "block": "utility.shuffle-loop",
+  "relation": "is",
+  "why": "Slices, shuffles, reverses, repeats and transposes a recording, with sequence length, two intervals, smoothing and drift. The engine's looper can replay slices as well, but without those four, so this is a block."
+ },
+ {
+  "key": "hx-effects#looper-deluxe-looper-stadium",
+  "block": "engine:looper",
+  "relation": "engine",
+  "why": "Actions of Looper: record, overdub, play, stop, clear, undo, redo, one-shot, reverse, half and double speed, with six minutes per track. It has no Low Cut and High Cut."
+ },
+ {
+  "key": "hx-effects#split-split-y",
+  "block": "engine:setLink",
+  "relation": "engine",
+  "why": "Two links with equal gain; the balance controls are Link::pan."
+ },
+ {
+  "key": "hx-effects#split-split-a-b",
+  "block": "engine:setLink",
+  "relation": "engine",
+  "why": "Two link gains. There is no single Route To control, and links cannot be moved by a pedal or a scene as on the original; two utility.gain blocks can."
+ },
+ {
+  "key": "hx-effects#split-split-crossover",
+  "block": "engine:setLink",
+  "relation": "engine",
+  "why": "Band::high to path A and Band::low to path B with one crossoverHz; Reverse swaps the bands."
+ },
+ {
+  "key": "hx-effects#split-split-dynamic",
+  "block": "utility.touch-split",
+  "relation": "is",
+  "why": "Soft playing to one path, loud to the other. The engine has no dynamic split, so one block per branch does it."
+ },
+ {
+  "key": "hx-effects#merge-merge-mixer",
+  "block": "engine:setLink",
+  "relation": "engine",
+  "why": "gainDb, pan and invert of the links into the common row."
+ }
+]

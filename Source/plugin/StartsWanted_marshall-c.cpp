@@ -1,0 +1,25 @@
+#include "Starts.h"
+
+// Settings to begin with for the Marshall TSL100, JMP-1, Major, Vintage Modern 2466 and Valvestate 8100 (LaneTripleLead, LaneRackFour, LaneMajor,
+// LaneTwoRange, LaneHybrid). The levels are written by StartsTest --fit <this file>.
+const std::vector<Start>& startsWantedMarshallC()
+{
+    static const std::vector<Start> list {
+        { "amp.triple-lead-100", "Crunch for open chords", "Gain at 5, Deep on: rock rhythm with room; Marshall 4x12", "guitar", { { "channel", 1.0f }, { "gain2", 5.0f }, { "volume2", 4.5f }, { "treble2", 5.5f }, { "middle2", 6.0f }, { "bass2", 5.0f }, { "presence2", 4.5f }, { "deep2", 1.0f } }, -14.0f, true, 0.0f },
+        { "amp.triple-lead-100", "Lead, Tone Shift in", "The middle taken back: heavy riffs; Marshall 4x12", "guitar", { { "channel", 2.0f }, { "gain3", 6.0f }, { "volume3", 4.0f }, { "toneShift3", 1.0f }, { "treble3", 5.5f }, { "middle3", 5.0f }, { "bass3", 6.0f }, { "presence2", 4.0f }, { "deep2", 1.0f } }, -14.9f, false, 0.0f },
+        { "amp.triple-lead-100", "Clean with springs", "Mid Boost out, bright and wide; Marshall 4x12", "guitar", { { "channel", 0.0f }, { "gain1", 5.0f }, { "volume1", 6.5f }, { "treble1", 5.5f }, { "middle1", 6.5f }, { "bass1", 6.0f }, { "presence1", 3.5f }, { "reverb1", 3.0f } }, -2.2f, false, 0.0f },
+        { "amp.rack-four", "OD1, rhythm of the nineties", "Gain 13 of 20, treble up: tight and close; Marshall 4x12", "guitar", { { "channel", 0.0f }, { "volume", 16.0f }, { "gain", 13.0f }, { "bass", 2.0f }, { "middle", 1.0f }, { "treble", 3.0f }, { "presence", 2.0f } }, -14.0f, true, 0.0f },
+        { "amp.rack-four", "OD2, long lead", "Gain 17, Bass Shift on, middle up; Marshall 4x12", "guitar", { { "channel", 1.0f }, { "volume", 16.0f }, { "gain", 17.0f }, { "bass", 0.0f }, { "middle", 3.0f }, { "treble", 2.0f }, { "presence", 1.0f }, { "bassShift", 1.0f } }, -11.8f, false, 2.0f },
+        { "amp.rack-four", "Clean 2, glass", "Bright picking, a little more bass; Marshall 4x12", "guitar", { { "channel", 3.0f }, { "volume", 17.0f }, { "gain", 10.0f }, { "bass", 2.0f }, { "middle", -1.0f }, { "treble", 0.0f }, { "presence", 1.0f } }, 6.0f, false, 0.0f },
+        { "amp.london-200", "Loud and clear", "1967 Lead, high jack of I: chords that stay whole; Marshall 4x12", "guitar", { { "channel", 0.0f }, { "model", 0.0f }, { "volumeI", 7.0f }, { "treble", 5.0f }, { "middle", 7.0f }, { "bass", 6.0f }, { "presence", 3.5f } }, -8.1f, true, 0.0f },
+        { "amp.london-200", "Jumped, all the way up", "Both channels, the driver and four KT88 at work; Marshall 4x12", "guitar", { { "channel", 4.0f }, { "model", 0.0f }, { "volumeI", 9.5f }, { "volumeII", 8.0f }, { "treble", 5.5f }, { "middle", 8.0f }, { "bass", 4.0f }, { "presence", 4.0f } }, -18.0f, false, 0.0f },
+        { "amp.london-200", "Head of 1968, dark", "Channel II, for fuzz and long notes; Marshall 4x12", "guitar", { { "channel", 2.0f }, { "model", 1.0f }, { "volumeII", 7.5f }, { "treble", 6.5f }, { "middle", 6.0f }, { "bass", 3.0f }, { "presence", 5.0f } }, -6.3f, false, 0.0f },
+        { "amp.two-range-100", "High, volumes even", "Rolls back to clean with the guitar; Marshall 4x12", "guitar", { { "channel", 1.0f }, { "volumeDetail", 6.0f }, { "volumeBody", 5.5f }, { "treble", 5.0f }, { "middle", 6.0f }, { "bass", 4.5f }, { "presence", 4.0f }, { "volumeMaster", 6.0f } }, -8.6f, true, 0.0f },
+        { "amp.two-range-100", "Low, turned up", "An old one near its end, Mid Boost in; Marshall 4x12", "guitar", { { "channel", 0.0f }, { "volumeDetail", 8.0f }, { "volumeBody", 8.0f }, { "midBoost", 1.0f }, { "treble", 5.5f }, { "middle", 6.0f }, { "bass", 3.5f }, { "presence", 4.5f }, { "volumeMaster", 8.0f } }, -12.6f, false, 0.0f },
+        { "amp.two-range-100", "Lead with the plate", "High, Mid Boost in, reverb at 4; Marshall 4x12", "guitar", { { "channel", 1.0f }, { "volumeDetail", 6.5f }, { "volumeBody", 7.0f }, { "midBoost", 1.0f }, { "treble", 5.0f }, { "middle", 7.0f }, { "bass", 3.5f }, { "reverb", 4.0f }, { "volumeMaster", 6.0f } }, -6.5f, false, 2.0f },
+        { "amp.hybrid-100", "OD2, cold metal", "Contour high: the middle is hollow; Marshall 4x12", "guitar", { { "channel", 1.0f }, { "overdrive", 1.0f }, { "gain2", 14.0f }, { "bass2", 6.0f }, { "middle2", 5.0f }, { "treble2", 5.5f }, { "contour", 7.5f }, { "volume2", 6.0f } }, -16.2f, true, 0.0f },
+        { "amp.hybrid-100", "OD1, bluesy, some reverb", "Contour in the middle, gain 13 of 20; Marshall 4x12", "guitar", { { "channel", 1.0f }, { "overdrive", 0.0f }, { "gain2", 13.0f }, { "bass2", 5.0f }, { "middle2", 7.0f }, { "treble2", 5.0f }, { "contour", 4.0f }, { "volume2", 7.5f }, { "reverb", 4.0f } }, -10.9f, false, 0.0f },
+        { "amp.hybrid-100", "Clean, wide awake", "Transistors, a tight low end; Marshall 4x12", "guitar", { { "channel", 0.0f }, { "crunch", 0.0f }, { "gain1", 4.0f }, { "bass1", 6.5f }, { "middle1", 6.0f }, { "treble1", 4.0f }, { "reverb", 3.0f } }, -2.7f, false, 0.0f },
+    };
+    return list;
+}

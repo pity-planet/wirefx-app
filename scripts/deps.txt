@@ -1,0 +1,6 @@
+# Libraries this project is built with. Read by fetch-deps.sh, fetch-deps.ps1 and CMakeLists.txt.
+# folder  repository                                              tag     commit                                    folders to check out
+JUCE      https://github.com/juce-framework/JUCE.git              9.0.7   ae9ad0d7bc5f7a96d11c69b23c1560132aadb99a  modules,extras
+nam       https://github.com/sdatkinson/NeuralAmpModelerCore.git  v0.6.2  c52bc01c510fefeb466b674a6f4441719f690177  NAM,tools,Dependencies
+eigen     https://gitlab.com/libeigen/eigen.git                   5.0.1   bc3b39870ecb690a623a3f49149a358b95c5781d  Eigen,unsupported
+json      https://github.com/nlohmann/json.git                    v3.12.0 55f93686c01528224f448c19128836e7df245f72  single_include

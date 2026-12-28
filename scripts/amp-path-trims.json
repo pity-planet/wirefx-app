@@ -1,0 +1,19 @@
+{
+ "amp.lift-and-shape": { "power": -0.2, "preamp": 0.0 },
+ "amp.valve-di": { "power": 4.6, "preamp": 0.0 },
+ "amp.rack-rigid": { "power": -32.8, "preamp": -0.8 },
+ "amp.little-four-band": { "power": -22.1, "preamp": 11.9 },
+ "amp.definition-650": { "power": -21.5, "preamp": 12.5 },
+ "amp.brick-tube-750": { "power": -19.5, "preamp": 14.5 },
+ "amp.blue-line-360": { "power": -15.0, "preamp": 14.9 },
+ "amp.dark-seven": { "power": 0.5, "preamp": 0.0 },
+ "amp.gain-hammer": { "power": 13.0, "preamp": 0.0 },
+ "amp.carbine-900": { "power": -30.5, "preamp": 4.4 },
+ "amp.graphic-300": { "power": -27.1, "preamp": 4.9 },
+ "amp.two-channel-rack": { "power": 2.5, "preamp": 0.0 },
+ "amp.neutral-bass": { "power": -27.2, "preamp": 4.8 },
+ "amp.flat-bass": { "power": 12.5, "preamp": 0.0 },
+ "amp.upright-bass": { "power": 6.9, "preamp": 0.0 },
+ "amp.clear-bass-drive": { "power": 14.4, "preamp": 0.0 },
+ "amp.tube-mic-channel": { "power": -9.7, "preamp": 0.0 }
+}

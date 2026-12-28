@@ -1,0 +1,26 @@
+#include "Starts.h"
+
+// Settings to begin with for an echo, a reverb, a preamp, a double drive and a tremolo of one maker: delay/CrescentBucket.cpp,
+// reverb/FlyingFaders.cpp, drive/HornbeamPreamp.cpp, drive/TwinstemDrive.cpp, modulation/CounterweightTremolo.cpp.
+// The levels are written by StartsTest --fit <this file>.
+const std::vector<Start>& startsWantedChaseBliss()
+{
+    static const std::vector<Start> list {
+        { "delay.crescent-bucket", "Dark and swaying", "Both chips, a slow sine on the clock, behind the dry sound", "guitar", { { "tone", 6.5f }, { "mix", 4.8f }, { "rate", 0.8f }, { "time", 420.0f }, { "regen", 4.4f }, { "depth", 3.4f }, { "chips", 1.0f }, { "wave", 1.0f } }, -1.7f, true, 0.0f },
+        { "delay.crescent-bucket", "Blurred room", "B: both chips at once, almost a reverb", "guitar", { { "tone", 5.0f }, { "mix", 5.2f }, { "rate", 1.4f }, { "time", 300.0f }, { "regen", 5.0f }, { "depth", 4.0f }, { "chips", 2.0f }, { "wave", 1.0f } }, -3.2f, false, 0.0f },
+        { "delay.crescent-bucket", "Hand on the clock", "Bounce turns Time and Depth to and fro: the pitch leans", "guitar", { { "tone", 4.0f }, { "mix", 5.0f }, { "rate", 0.5f }, { "time", 260.0f }, { "regen", 5.0f }, { "depth", 3.0f }, { "chips", 1.0f }, { "dip-time", 1.0f }, { "dip-depth", 2.0f }, { "bounce", 1.0f }, { "sweep", 0.0f } }, -1.4f, false, 0.0f },
+        { "reverb.flying-faders", "Hall of 1978", "Standard clock, a long low end under softer mids", "guitar", { { "bass", 5.6f }, { "mids", 4.8f }, { "cross", 420.0f }, { "treble", 5.8f }, { "mix", 30.0f }, { "predelay", 2.0f }, { "type", 2.0f }, { "diffusion", 1.0f }, { "tankmod", 0.0f }, { "clock", 1.0f } }, -0.9f, true, 0.0f },
+        { "reverb.flying-faders", "Turning plate", "Plate with the fast, narrow modulation", "guitar", { { "bass", 3.8f }, { "mids", 5.4f }, { "cross", 260.0f }, { "treble", 7.6f }, { "mix", 27.0f }, { "predelay", 0.8f }, { "type", 1.0f }, { "diffusion", 1.0f }, { "tankmod", 2.0f }, { "clock", 0.0f } }, -1.7f, false, 0.0f },
+        { "reverb.flying-faders", "Worn echoes", "LoFi clock turned down: smeared repeats into a hall", "guitar", { { "bass", 4.0f }, { "mids", 4.2f }, { "cross", 362.0f }, { "treble", 5.0f }, { "mix", 34.0f }, { "predelay", 6.4f }, { "type", 2.0f }, { "diffusion", 2.0f }, { "tankmod", 1.0f }, { "clock", 2.0f } }, -1.2f, false, 0.0f },
+        { "drive.hornbeam", "Edge of a tube amp", "Transistors only, a little lift in the middle", "guitar", { { "volume", 5.0f }, { "treble", 6.0f }, { "mids", 2.5f }, { "freq", 900.0f }, { "bass", 6.0f }, { "gain", 1.6f }, { "place", 1.0f }, { "q", 0.0f }, { "diode", 0.0f }, { "fuzz", 0.0f } }, -7.0f, true, 0.0f },
+        { "drive.hornbeam", "Pushed middle", "Germanium diodes, Mids up in front of the gain", "guitar", { { "volume", 7.5f }, { "treble", 6.5f }, { "mids", 7.0f }, { "freq", 750.0f }, { "bass", 4.5f }, { "gain", 5.0f }, { "place", 1.0f }, { "q", 0.0f }, { "diode", 2.0f }, { "fuzz", 0.0f } }, -6.9f, false, 0.0f },
+        { "drive.hornbeam", "Fuzz that shuts", "Gated fuzz, a scoop behind it: notes end at once", "guitar", { { "volume", 4.6f }, { "treble", 7.0f }, { "mids", -7.0f }, { "freq", 800.0f }, { "bass", 6.5f }, { "gain", 2.2f }, { "place", 2.0f }, { "q", 0.0f }, { "diode", 0.0f }, { "fuzz", 2.0f }, { "gate", 4.0f } }, -6.5f, false, 0.0f },
+        { "drive.twinstem", "Low gain, tight", "Channel A alone, drive at the edge", "guitar", { { "gain-a", 1.6f }, { "master", 4.8f }, { "tone-a", 5.5f }, { "kind-a", 1.0f }, { "on-a", 1.0f }, { "on-b", 0.0f } }, -4.0f, true, 0.0f },
+        { "drive.twinstem", "Boost into drive", "B's op-amp boost pushes A: more gain, more middle", "guitar", { { "gain-a", 3.0f }, { "master", 4.4f }, { "gain-b", 4.5f }, { "tone-a", 5.0f }, { "stack", 5.5f }, { "tone-b", 5.0f }, { "kind-a", 1.0f }, { "route", 2.0f }, { "kind-b", 2.0f }, { "on-a", 1.0f }, { "on-b", 1.0f } }, -10.3f, false, 0.0f },
+        { "drive.twinstem", "Fuzz beside a clean boost", "Side by side: fat fuzz with every note still clear", "guitar", { { "gain-a", 2.5f }, { "master", 4.4f }, { "gain-b", 6.0f }, { "tone-a", 6.0f }, { "stack", 4.5f }, { "tone-b", 4.5f }, { "kind-a", 0.0f }, { "route", 0.0f }, { "kind-b", 0.0f }, { "on-a", 1.0f }, { "on-b", 1.0f } }, -6.7f, false, 0.0f },
+        { "modulation.counterweight-tremolo", "Soft volume", "Standard, round and even: under a clean amplifier", "guitar", { { "drive", 1.6f }, { "volume", 10.0f }, { "tone", 5.2f }, { "rate", 4.4f }, { "depth", 5.5f }, { "sway", 5.0f }, { "mode", 0.0f }, { "left", 0.0f }, { "right", 2.0f } }, -0.7f, true, 0.0f },
+        { "modulation.counterweight-tremolo", "Brown and bright", "Harmonic: from bright to dark, the loudness stays", "guitar", { { "drive", 1.0f }, { "volume", 10.0f }, { "tone", 7.5f }, { "rate", 3.4f }, { "depth", 7.5f }, { "sway", 5.0f }, { "mode", 2.0f }, { "left", 0.0f }, { "right", 2.0f } }, -2.7f, false, 0.0f },
+        { "modulation.counterweight-tremolo", "Slows down by itself", "Ramp: starts fast when switched on and settles", "guitar", { { "drive", 4.0f }, { "volume", 10.0f }, { "tone", 6.0f }, { "rate", 3.0f }, { "depth", 8.0f }, { "sway", 6.5f }, { "mode", 1.0f }, { "left", 0.0f }, { "right", 2.0f }, { "dip-rate", 2.0f }, { "sweep", 1.0f }, { "bounce", 0.0f } }, 3.2f, false, 0.0f },
+    };
+    return list;
+}

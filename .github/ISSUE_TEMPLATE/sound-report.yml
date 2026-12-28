@@ -1,0 +1,86 @@
+name: Sound report
+description: An effect, amp or preset sounds wrong, or different from the original you own
+title: "[Sound] "
+labels: [sound]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. Leave out your name, e-mail address and folder names.
+        Attach only recordings of your own playing, and no captures or impulse responses you may not share.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The test number in the name of your download, or the commit you built
+      placeholder: 0.1.0 (test13)
+    validations: { required: true }
+  - type: input
+    id: block
+    attributes:
+      label: Effect, amp or preset
+      description: The name on the card, or its ID
+      placeholder: BOSS BD-2, drive.bd2
+    validations: { required: true }
+  - type: dropdown
+    id: verdict
+    attributes:
+      label: In one word
+      options: [It sounds wrong, It was better before, It differs from the original, It crackles or drops out, It is silent, Too loud or too quiet]
+    validations: { required: true }
+  - type: textarea
+    id: heard
+    attributes:
+      label: What you heard, and what you expected
+      placeholder: With Gain at 3 it stays distorted when I play softly. My pedal cleans up.
+    validations: { required: true }
+  - type: textarea
+    id: knobs
+    attributes:
+      label: Knobs, switches and scene
+      description: The values on the card, and the scene that was on. The same values on the original, if you compared.
+      placeholder: "Gain 3, Tone 5, Level 6, scene 1"
+    validations: { required: true }
+  - type: input
+    id: original
+    attributes:
+      label: What you compared it with
+      description: The exact original and its version, or "from memory"
+  - type: input
+    id: source
+    attributes:
+      label: Instrument, pickup and input
+      placeholder: Jazzmaster, neck pickup, Hi-Z input, gain set with "Set the gain from my playing"
+    validations: { required: true }
+  - type: input
+    id: device
+    attributes:
+      label: Audio interface, driver, sample rate and buffer
+      placeholder: Interface name, ASIO, 48 kHz, 128
+    validations: { required: true }
+  - type: input
+    id: system
+    attributes:
+      label: System, processor, and app or DAW
+      placeholder: Windows 11, Ryzen 5 5600, app
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to hear it again
+      placeholder: |
+        1. Empty rig
+        2. Add BD-2
+        3. Gain 3, play softly
+  - type: textarea
+    id: rig
+    attributes:
+      label: Rig or recording (optional)
+      description: Put the .mrig file in a .zip. It can name files on your computer, so look through it first. A short recording of the dry instrument helps most.
+  - type: checkboxes
+    id: mine
+    attributes:
+      label: Before you send
+      options:
+        - label: What I attached is mine to share, and holds nothing private
+          required: true
