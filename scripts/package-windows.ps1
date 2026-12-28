@@ -8,7 +8,8 @@ param (
 )
 
 $here = $PSScriptRoot
-& "$here\fetch-deps.ps1" -Target $DepsDir
+$ErrorActionPreference = 'Continue'    # GitHub sets Stop, and then every word that git says on its error line would end it
+powershell -ExecutionPolicy Bypass -File "$here\fetch-deps.ps1" -Target $DepsDir
 if ($LASTEXITCODE -ne 0) { exit 1 }
 foreach ($target in 'ModularRig_Standalone', 'ModularRig_VST3')
 {
